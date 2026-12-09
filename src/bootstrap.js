@@ -1,5 +1,11 @@
 // Developed by Cosmin
 
+// Hosting fix for the Muse VM (must stay above the discord.js import):
+// making @discordjs/ws use the global undici WebSocket honours
+// NODE_USE_ENV_PROXY, so the gateway works behind the egress proxy.
+// Harmless on a direct connection. Same fix as Tally/Zeus.
+process.versions.bun = '1.2.0';
+
 const { Client, GatewayIntentBits, Partials, Collection, REST, Routes } = require('discord.js');
 require('./services/noAccent');          // containers stay clean: no accent colour
 const Dokdo = require('dokdo');
