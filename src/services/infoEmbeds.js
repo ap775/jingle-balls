@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — user and server info: one small container each, no colours, nothing that is not needed.
+// jingle balls — user and server info: one small container each, no colours, nothing that is not needed.
 // userinfo   Overview · Roles · Assets (buttons switch the view in place)
 // serverinfo name, owner, age, verification, the counts and the image links
 

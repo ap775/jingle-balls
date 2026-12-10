@@ -1,6 +1,6 @@
 // Developed by Cosmin
 // module : voicemasterView
-// paw — voicemaster views.
+// jingle balls — voicemaster views.
 // Every card here is built from the shared UI kit (services/ui.js), so it matches the
 // rest of the bot. Three surfaces:
 // panel()      the public card in the control channel. Two buttons, nothing else.

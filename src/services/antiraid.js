@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · antiraid. Watches joins; when too many arrive too fast the server goes into raid mode:
+// jingle balls · antiraid. Watches joins; when too many arrive too fast the server goes into raid mode:
 // · everyone who joined in the burst gets the response (kick / ban / timeout)
 // · everyone who joins while it lasts gets it too
 // · optional: lockdown the server and raise the verification level, both undone when it ends

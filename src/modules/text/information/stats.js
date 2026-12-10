@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · ,stats — server and member analytics.
+// jingle balls · ,stats — server and member analytics.
 // Everyone gets four buttons (Overview, Activity, Messages, Members) on a 30 day lookback.
 // A premium server also gets two dropdowns under them: Lookback (24h to 30 days) and User analytics (pick a member).
 

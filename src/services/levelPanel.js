@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · the `level setup` panel and the level-up embed editor.
+// jingle balls · the `level setup` panel and the level-up embed editor.
 // panel()    the container: status, where to announce, message style (Normal Message / Embed / Container)
 // editor()   a live-preview embed with buttons that open modals for every part of it
 // Component ids are `lvl:<action>`; events/interactions/levelHandler.js answers them.

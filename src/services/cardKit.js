@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · layout pieces shared by the canvas cards. Plain on purpose: flat background, one sans font,
+// jingle balls · layout pieces shared by the canvas cards. Plain on purpose: flat background, one sans font,
 // no frames, arrows, diamonds or divider lines.
 
 const U = require('./cardArt');

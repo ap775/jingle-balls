@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · /game: two player mini games. Works in DMs, on a user install and in servers.
+// jingle balls · /game: two player mini games. Works in DMs, on a user install and in servers.
 
 const { SlashCommandBuilder } = require('discord.js');
 const games = require('../../services/games');

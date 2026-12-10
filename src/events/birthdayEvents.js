@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · birthday announcements. Every few minutes: for each server that turned birthdays on, find members whose
+// jingle balls · birthday announcements. Every few minutes: for each server that turned birthdays on, find members whose
 // birthday is today (in the server's time zone) and post the embed once.
 
 const db = require('../database/birthdays');

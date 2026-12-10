@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · the lookup panel: browse the usernames and vanity codes the bot has seen released.
+// jingle balls · the lookup panel: browse the usernames and vanity codes the bot has seen released.
 // Tabs, search, length / character filters, sort and match mode, paged 10 at a time.
 
 const { ModalBuilder, LabelBuilder, TextInputBuilder, TextInputStyle, StringSelectMenuBuilder, SectionBuilder, MessageFlags } = require('discord.js');

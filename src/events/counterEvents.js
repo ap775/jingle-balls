@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · counter channels: starts the refresh timer (see services/counters.js).
+// jingle balls · counter channels: starts the refresh timer (see services/counters.js).
 
 const counters = require('../services/counters');
 

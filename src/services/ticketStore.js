@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — tickets: settings, variables and small helpers shared by the setup UI,
+// jingle balls — tickets: settings, variables and small helpers shared by the setup UI,
 // the interaction handler, the runtime and the automation sweeper.
 
 const { TicketPanel, Ticket } = require('../database/schemas');

@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — ticket interactions. Returns true when it handled the interaction.
+// jingle balls — ticket interactions. Returns true when it handled the interaction.
 // tk:open:<panel>[:<type>]   open a ticket (button)         tk:menu:<panel>   open a ticket (dropdown)
 // tk:s:*   basics card (setup)       tk:a:*   advanced editor       tk:m:*   modal submits
 // tk:t:*   buttons inside a ticket   tk:r:<ticket>:<n>   rating

@@ -1,4 +1,4 @@
 // Developed by Cosmin
-// paw · economy: crime
+// jingle balls · economy: crime
 
 module.exports = require('../../../services/economy/commands').build('crime');

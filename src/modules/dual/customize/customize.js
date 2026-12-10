@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — /customize (alias: custom)
+// jingle balls — /customize (alias: custom)
 // Server administrators change how I look in ONE server: name, avatar, banner, bio and name style.
 // Six buttons, and every one opens a modal (avatar and banner take a real image upload).
 // It is a premium feature: without Branding or Server Premium every button answers with the private premium card.

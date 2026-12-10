@@ -1,4 +1,4 @@
-# Paw
+# Jingle Balls
 
 A multipurpose Discord bot built on discord.js v14. Moderation, security, community tools, economy, music and server analytics, all with a clean Components V2 interface.
 
@@ -24,8 +24,8 @@ Default prefix is `,` and it can be changed per server. Most commands also work 
 ## Setup
 
 ```bash
-git clone <your-repository-url> paw
-cd paw
+git clone <your-repository-url> jingle-balls
+cd jingle-balls
 npm install
 cp .env.example .env
 ```
@@ -69,7 +69,7 @@ Any PostgreSQL 13 or newer works. Set `DATABASE_URL` and the tables are created 
 
 ## Emojis
 
-Paw works with no custom emoji at all, icons fall back to plain text. A bundled set of images lives in `src/media/emoji-pack`, named after the keys in `src/media/emojis.json`. With `BOT_TOKEN` set, the bot uploads every image whose key is still empty as an application emoji on start, writes the ids into `emojis.json` and restarts once. It never deletes anything.
+Jingle Balls works with no custom emoji at all, icons fall back to plain text. A bundled set of images lives in `src/media/emoji-pack`, named after the keys in `src/media/emojis.json`. With `BOT_TOKEN` set, the bot uploads every image whose key is still empty as an application emoji on start, writes the ids into `emojis.json` and restarts once. It never deletes anything.
 
 To add or replace one, put a PNG or GIF named exactly like its key into `tempassets/` and restart. `src/media/emojis.md` lists every key.
 

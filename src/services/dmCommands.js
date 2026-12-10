@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · commands that work in DMs and as a user install (no server needed).
+// jingle balls · commands that work in DMs and as a user install (no server needed).
 // Slash: bootstrap registers only these for DMs and user installs. Prefix: handleDM() below runs them from a DM.
 
 const config = require('../settings');

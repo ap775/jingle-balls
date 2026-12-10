@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · ,usernames  ·  /usernames
+// jingle balls · ,usernames  ·  /usernames
 // <name>   what the bot can tell about a username        (captcha first)
 // list     released usernames the bot has seen
 // Discord does not let bots check whether a username is free, so this reports what can be known.

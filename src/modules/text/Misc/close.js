@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — ,close is a shortcut for `ticket close` (works inside ticket channels).
+// jingle balls — ,close is a shortcut for `ticket close` (works inside ticket channels).
 
 module.exports = {
     name: 'close',

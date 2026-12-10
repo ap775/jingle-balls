@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · member profile card. Banner on top, round avatar, name, tagline, short description and three details
+// jingle balls · member profile card. Banner on top, round avatar, name, tagline, short description and three details
 // (location, age, profession). Everything on it is the member's own: text, banner picture and theme.
 
 const { createCanvas, loadImage } = require('@napi-rs/canvas');

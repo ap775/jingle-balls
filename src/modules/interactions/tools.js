@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · /tools: the small personal tools as one slash command, so they work in DMs and on a user install.
+// jingle balls · /tools: the small personal tools as one slash command, so they work in DMs and on a user install.
 // (A bot can't read prefix messages in someone else's DMs, only slash commands reach it there.)
 
 const { SlashCommandBuilder } = require('discord.js');

@@ -1,4 +1,4 @@
 // Developed by Cosmin
-// paw · economy: coinflip
+// jingle balls · economy: coinflip
 
 module.exports = require('../../../services/economy/commands').build('coinflip');

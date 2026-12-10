@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · new-post alerts. One adapter per platform:
+// jingle balls · new-post alerts. One adapter per platform:
 // resolve(arg) → { key, name, url, avatar }   find the account and its stable id
 // fetch(key)   → [{ id, title, text, url, thumb, at, author }]  newest first
 // YouTube and Reddit read free public feeds. Instagram, TikTok and X use SocialCrawl (1 lookup per check).
@@ -8,7 +8,7 @@ const sc = require('./socialcrawl');
 
 class FeedError extends Error {}
 
-const UA = 'Mozilla/5.0 (compatible; paw-bot/1.0; +https://discord.com)';
+const UA = 'Mozilla/5.0 (compatible; jingle-balls-bot/1.0; +https://discord.com)';
 const decode = (s) => String(s ?? '').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&amp;/g, '&').trim();
 const tag = (xml, name) => { const m = xml.match(new RegExp(`<${name}(?:\\s[^>]*)?>([\\s\\S]*?)</${name}>`)); return m ? decode(m[1]) : null; };
 const attr = (xml, name, a) => xml.match(new RegExp(`<${name}\\s[^>]*?${a}="([^"]*)"`))?.[1] ?? null;

@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · ,youtube  ·  /youtube
+// jingle balls · ,youtube  ·  /youtube
 // <query> / search     search videos (free, no credits)
 // channel <@handle>    channel card
 // videos <@handle>     latest uploads        shorts <@handle>   latest shorts

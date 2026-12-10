@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — proof images for moderation commands (optional, up to 3).
+// jingle balls — proof images for moderation commands (optional, up to 3).
 // Prefix:  ,ban @user spamming   + attach up to 3 images to the same message
 // Slash:   /moderation ban user:@x proof:<image> proof2:<image> proof3:<image>
 // The result card shows them, and the moderation log gets them as proof.

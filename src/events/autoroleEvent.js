@@ -1,6 +1,6 @@
 // Developed by Cosmin
 // module : autoroleEvent
-// paw — hands out the configured autoroles when someone joins.
+// jingle balls — hands out the configured autoroles when someone joins.
 
 const AutoRole = require('../database/schemas/AutoRole');
 

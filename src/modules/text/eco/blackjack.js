@@ -1,4 +1,4 @@
 // Developed by Cosmin
-// paw · economy: blackjack
+// jingle balls · economy: blackjack
 
 module.exports = require('../../../services/economy/commands').build('blackjack');

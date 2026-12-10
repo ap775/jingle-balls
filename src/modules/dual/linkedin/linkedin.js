@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · ,linkedin  ·  /linkedin   (data from SocialCrawl)
+// jingle balls · ,linkedin  ·  /linkedin   (data from SocialCrawl)
 // LinkedIn lookups cost 5 credits each, so they are kept to the useful few.
 
 const sc = require('../../../services/socialcrawl');

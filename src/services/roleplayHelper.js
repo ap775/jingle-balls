@@ -1,6 +1,6 @@
 // Developed by Cosmin
 // @file roleplayHelper.js
-// paw — roleplay engine. GIFs come from https://github.com/itsfizys/gifcdn
+// jingle balls — roleplay engine. GIFs come from https://github.com/itsfizys/gifcdn
 // (70 categories). Every action is one row in `roleplayActions`; the hybrid
 // command, the prefix aliases and the "Back" buttons all read from it.
 // global AbortSignal

@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — /language (alias: lang)
+// jingle balls — /language (alias: lang)
 // A small container with one dropdown. The choice is saved per USER, so it
 // follows the person into every server and DM and never touches anyone else's
 // setting — two members of the same server can use different languages.

@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — reactionrole (rr): reaction roles on any message. Prefix only.
+// jingle balls — reactionrole (rr): reaction roles on any message. Prefix only.
 // rr add <message link | id> <@role> <emoji>
 // rr remove <message link | id> <emoji | @role>
 // rr list          rr reset <message link | id>

@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — ticket
+// jingle balls — ticket
 // Setup (Manage Server)
 // ticket setup [name]      one-screen setup, with an Advanced editor for everything else
 // ticket panel [name]      publish the panel again

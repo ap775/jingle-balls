@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — per-server accent colour.
+// jingle balls — per-server accent colour.
 // Every container/embed in the bot uses the neutral grey 0x2B2D31 as its
 // "no colour" accent. A server can pick its own accent; this module swaps the
 // grey for that colour at build time, using the server of the interaction /

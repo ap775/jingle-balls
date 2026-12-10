@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — presence: ONE custom activity, set once, never rotated.
+// jingle balls — presence: ONE custom activity, set once, never rotated.
 // Edit `STATUS.text` in src/settings/index.js (or the ACTIVITY_TEXT env var). The only token is {prefix}.
 // The mobile icon is not touched here: it comes from services/gateway.js and stays exactly as it was.
 

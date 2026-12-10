@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — ticket panel images. A member uploads a picture in a modal; it is stored here and sent as an
+// jingle balls — ticket panel images. A member uploads a picture in a modal; it is stored here and sent as an
 // attachment of the panel message itself, so it never expires like a plain Discord link would.
 
 const { TicketAsset } = require('../database/schemas');

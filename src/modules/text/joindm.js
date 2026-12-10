@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · ,joindm — the DM every new member gets
+// jingle balls · ,joindm — the DM every new member gets
 // joindm setup               the configuration panel
 // joindm enable|disable
 // joindm message <text>      set the message (variables work)

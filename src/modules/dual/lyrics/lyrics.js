@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · music · lyrics
+// jingle balls · music · lyrics
 
 const { command } = require('../../../services/music/kit');
 const { findLyrics } = require('../../../services/music/lyrics');

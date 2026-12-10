@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — premium (hybrid). Three plans: server, user and branding.
+// jingle balls — premium (hybrid). Three plans: server, user and branding.
 // premium                      the three plans and what you have
 // premium me                   your own plans
 // premium trial                3 days of Server Premium (server owner only, once)

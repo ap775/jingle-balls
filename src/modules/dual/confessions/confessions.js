@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · confessions (hybrid): setup and moderation for anonymous confessions. Members use /confess.
+// jingle balls · confessions (hybrid): setup and moderation for anonymous confessions. Members use /confess.
 // ,confessions setup <#channel> [#review]    ,confessions review [#channel]    ,confessions votes <on|off>
 // ,confessions cooldown <seconds>    ,confessions ban <number>    ,confessions unban <number>
 // ,confessions enable | disable | config

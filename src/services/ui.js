@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — shared UI kit
+// jingle balls — shared UI kit
 // One place for the look of every reply: a single neutral grey accent, three
 // event colours (success / warning / error), and small builders so commands
 // stay short. Keep replies minimal: a title or one line, optional controls.
@@ -120,7 +120,7 @@ function select(id, placeholder, options, { min, max, disabled = false } = {}) {
 
 // ready-made replies
 
-/** paw's voice: short replies start in lowercase ("you need the permission~"), the rest is left alone. */
+/** jingle balls's voice: short replies start in lowercase ("you need the permission~"), the rest is left alone. */
 const soft = (m) => (typeof m === 'string' ? m.replace(/^([A-Z])(?=[a-z'’]{1,})/, (c) => c.toLowerCase()) : m);
 
 /**

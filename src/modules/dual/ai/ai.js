@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · ,ai <prompt|imagine|tts|analyse|translate|summarize|enable|disable|clear>  ·  /ai
+// jingle balls · ,ai <prompt|imagine|tts|analyse|translate|summarize|enable|disable|clear>  ·  /ai
 
 const { SlashCommandBuilder, MessageFlags } = require('discord.js');
 const provider = require('../../../services/aiProvider');

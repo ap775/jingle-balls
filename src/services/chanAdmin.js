@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — everyday channel commands (prefix only, so they take no slash slots):
+// jingle balls — everyday channel commands (prefix only, so they take no slash slots):
 // nsfw · sfw · channelname · settopic · createchannel · deletechannel · setcategory · syncperms · limit
 // Each one needs Manage Channels for you and for me, answers with one short line, and never pings.
 

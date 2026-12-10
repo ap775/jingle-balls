@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — ,rename is a shortcut for `ticket rename` (works inside ticket channels).
+// jingle balls — ,rename is a shortcut for `ticket rename` (works inside ticket channels).
 
 module.exports = {
     name: 'rename',

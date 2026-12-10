@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — Discohook JSON → a message the bot can send.
+// jingle balls — Discohook JSON → a message the bot can send.
 // Discohook gives three shapes of JSON:
 // • one message      { content, embeds, components, flags, ... }       (JSON Data Editor)
 // • a backup         { messages: [ { data: { ... } }, ... ] }

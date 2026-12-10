@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — roleicon (ri): set or clear a role's icon. Prefix only.
+// jingle balls — roleicon (ri): set or clear a role's icon. Prefix only.
 
 const ui = require('../../../services/ui');
 const rt = require('../../../services/roleTools');

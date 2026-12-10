@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · music · remove
+// jingle balls · music · remove
 
 const { command } = require('../../../services/music/kit');
 const E = require('../../../services/music/emojis');

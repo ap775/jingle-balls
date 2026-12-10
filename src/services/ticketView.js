@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — ticket UI.
+// jingle balls — ticket UI.
 // setupCard      the one-screen basics: panel channel, support role(s), category
 // advancedCard   tabbed editor (Overview · Appearance · Access · Automation · Messages)
 // optionsCard    manage ticket types
@@ -226,7 +226,7 @@ function openRows(panel, s) {
 
 const siteOf = () => String(config.WEBSITE || config.SUPPORT_SERVER || '').replace(/^https?:\/\//, '').replace(/\/+$/, '');
 /** Free servers always carry this footer. */
-const brandFooter = () => `Powered by paw${siteOf() ? ` · ${siteOf()}` : ''}`;
+const brandFooter = () => `Powered by jingle balls${siteOf() ? ` · ${siteOf()}` : ''}`;
 
 /**
  * The message posted in the panel channel (and shown by Preview).

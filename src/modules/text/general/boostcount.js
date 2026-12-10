@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — boostcount (bc)
+// jingle balls — boostcount (bc)
 // Minimal card: the boost total as a heading, server level and booster count underneath.
 // Note: "boosts" is already an alias of the boost-message command, so it is not used here.
 

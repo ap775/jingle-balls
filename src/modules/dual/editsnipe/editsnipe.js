@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — editsnipe (hybrid), with subcommands.
+// jingle balls — editsnipe (hybrid), with subcommands.
 // ,editsnipe                 every saved one, paged
 // ,editsnipe latest          just the newest
 // ,editsnipe list            every saved one, paged

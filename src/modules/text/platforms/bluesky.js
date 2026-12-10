@@ -1,4 +1,4 @@
 // Developed by Cosmin
-// paw · platform: bluesky (prefix only)
+// jingle balls · platform: bluesky (prefix only)
 
 module.exports = require('../../../services/platforms').build('bluesky');

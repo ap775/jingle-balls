@@ -1,4 +1,4 @@
 // Developed by Cosmin
-// paw · economy: stocks
+// jingle balls · economy: stocks
 
 module.exports = require('../../../services/economy/commands').build('stocks');

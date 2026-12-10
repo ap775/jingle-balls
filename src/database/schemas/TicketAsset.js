@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — images uploaded for a ticket panel (banner, thumbnail). Stored here because Discord upload links expire.
+// jingle balls — images uploaded for a ticket panel (banner, thumbnail). Stored here because Discord upload links expire.
 
 const { DataTypes } = require('sequelize');
 const BaseModel = require('../BaseModel');

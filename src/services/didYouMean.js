@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — "No command named x was found. Did you mean ,y?" for unknown prefix commands.
+// jingle balls — "No command named x was found. Did you mean ,y?" for unknown prefix commands.
 
 const MessageFlags_V2 = 1 << 15;
 const last = new Map();   // userId -> time, so a spammed typo gets one answer

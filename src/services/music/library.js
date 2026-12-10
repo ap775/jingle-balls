@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · music · personal library helpers (playlists + favorites)
+// jingle balls · music · personal library helpers (playlists + favorites)
 // shared by the `playlist` and `favorite` commands.
 
 const { ContainerBuilder, ActionRowBuilder, ButtonBuilder, ButtonStyle, ComponentType } = require('discord.js');

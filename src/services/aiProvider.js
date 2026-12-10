@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · AI providers. Each job has its own provider (all with free tiers). Set the keys you have in .env:
+// jingle balls · AI providers. Each job has its own provider (all with free tiers). Set the keys you have in .env:
 // chat + vision   NavyAI → Groq → OpenRouter → Gemini → Cerebras   (first one with a key; the next ones are the backups)
 // fast jobs       Groq → Cerebras → Gemini → OpenRouter    (automod / antinuke judging)
 // speech          Sarvam (bulbul)

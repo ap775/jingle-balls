@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — unjail @user  (same as: jail release @user)
+// jingle balls — unjail @user  (same as: jail release @user)
 
 module.exports = {
     name: 'unjail',

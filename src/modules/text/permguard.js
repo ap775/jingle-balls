@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · ,permguard — keep powerful permissions where you approved them
+// jingle balls · ,permguard — keep powerful permissions where you approved them
 // permguard                 the panel
 // permguard on|off
 // permguard allow @role     approve a role

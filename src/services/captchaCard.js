@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · captcha cards. Simple on purpose: readable for people, annoying for scripts.
+// jingle balls · captcha cards. Simple on purpose: readable for people, annoying for scripts.
 // Returns { code, buffer } where buffer is a PNG.
 
 const path = require('path');

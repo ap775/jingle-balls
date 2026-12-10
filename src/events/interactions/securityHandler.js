@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · antiraid / lockdown / permission guard panels.   ar:<action>  ld:<action>  pg:<action>
+// jingle balls · antiraid / lockdown / permission guard panels.   ar:<action>  ld:<action>  pg:<action>
 
 const { ActionRowBuilder, ModalBuilder, TextInputBuilder, TextInputStyle, MessageFlags } = require('discord.js');
 const ms = require('ms');

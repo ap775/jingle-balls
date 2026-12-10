@@ -1,6 +1,6 @@
 // Developed by Cosmin
 
-// paw — language scope.
+// jingle balls — language scope.
 //
 // Only the commands listed in LOCALIZED reply in the user's language.
 // Everything else (moderation, antinuke, automod, logging, tickets, welcome,

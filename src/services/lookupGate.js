@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · captcha gate for lookup / vanity / usernames.
+// jingle balls · captcha gate for lookup / vanity / usernames.
 // ensure(ctx) → true when the person may continue (premium, or solved a captcha in the last 12 hours).
 // Otherwise a captcha card is shown; the promise settles once it is solved (true), or expires (false).
 

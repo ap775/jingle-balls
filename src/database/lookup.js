@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · storage for the lookup panel (names the bot has seen released), captcha passes and vanity watches.
+// jingle balls · storage for the lookup panel (names the bot has seen released), captcha passes and vanity watches.
 // Tables start with "lk_" (anything starting with "vanity" is dropped at startup).
 
 const { pool, getOne, getAll, run } = require('./pg');

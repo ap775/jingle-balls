@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · shared pieces for the gaming and developer platform commands (prefix only).
+// jingle balls · shared pieces for the gaming and developer platform commands (prefix only).
 // makePlatform({ name, aliases, description, subs, fallback }) → a prefix command with sub-commands
 // card({...}) → the same clean container for every platform
 
@@ -21,7 +21,7 @@ async function get(url, { json = true, notFound = 'I couldn\'t find that.', miss
     try {
         res = await fetch(url, {
             method, body: body ? JSON.stringify(body) : undefined, signal: AbortSignal.timeout(timeout),
-            headers: { 'user-agent': 'paw-bot/2.0 (+https://discord.com)', accept: json ? 'application/json' : '*/*', ...(body ? { 'content-type': 'application/json' } : {}), ...headers },
+            headers: { 'user-agent': 'jingle-balls-bot/2.0 (+https://discord.com)', accept: json ? 'application/json' : '*/*', ...(body ? { 'content-type': 'application/json' } : {}), ...headers },
         });
     } catch { throw new PlatformError('That service did not answer in time, try again in a moment.'); }
     if (missing.includes(res.status)) throw new PlatformError(notFound);

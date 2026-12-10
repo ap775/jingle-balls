@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · ,domain  ·  /domain
+// jingle balls · ,domain  ·  /domain
 // lookup <domain>        registration details (RDAP)       dns <domain> [type]   DNS records
 // ssl <domain>           certificate details               ip <domain>           addresses it points to
 // availability <domain>  is it free to register           sub <domain>          subdomains from certificate logs

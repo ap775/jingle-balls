@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — ,transcript is a shortcut for `ticket transcript` (works inside ticket channels).
+// jingle balls — ,transcript is a shortcut for `ticket transcript` (works inside ticket channels).
 
 module.exports = {
     name: 'transcript',

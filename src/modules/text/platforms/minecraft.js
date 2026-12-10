@@ -1,4 +1,4 @@
 // Developed by Cosmin
-// paw · platform: minecraft (prefix only)
+// jingle balls · platform: minecraft (prefix only)
 
 module.exports = require('../../../services/platforms').build('minecraft');

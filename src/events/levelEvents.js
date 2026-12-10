@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · levels: XP for messages and voice time, and giving reward roles back to members who return.
+// jingle balls · levels: XP for messages and voice time, and giving reward roles back to members who return.
 
 const { Events } = require('discord.js');
 const L = require('../services/levels');

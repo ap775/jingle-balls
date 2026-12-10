@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · join DM. A message (text, saved embed or saved container) sent to every new member,
+// jingle balls · join DM. A message (text, saved embed or saved container) sent to every new member,
 // with a link button that names the server it came from.
 
 const { SectionBuilder, ActionRowBuilder, ButtonBuilder, ButtonStyle, MessageFlags, PermissionFlagsBits: P } = require('discord.js');

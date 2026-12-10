@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — autorole (ar): roles given to new humans / bots. Prefix only.
+// jingle balls — autorole (ar): roles given to new humans / bots. Prefix only.
 // ar humans <@role>        toggle      ar humans add|remove <@role>
 // ar bots <@role>          toggle      ar list      ar reset
 

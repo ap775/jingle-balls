@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — membercount (mc, members)
+// jingle balls — membercount (mc, members)
 // Minimal card: the total as a heading, humans and bots underneath.
 
 const ui = require('../../../services/ui');

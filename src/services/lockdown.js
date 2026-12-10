@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · lockdown. Stops @everyone from talking in every channel (or lets them back in).
+// jingle balls · lockdown. Stops @everyone from talking in every channel (or lets them back in).
 // Each channel remembers the @everyone overwrite it had, so unlocking puts everything back exactly.
 // start / end         the actions (also used by antiraid)
 // status              what the panel shows

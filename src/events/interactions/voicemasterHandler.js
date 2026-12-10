@@ -1,6 +1,6 @@
 // Developed by Cosmin
 // @file voicemasterHandler.js
-// paw — voicemaster interactions (panel, dashboard, setup).
+// jingle balls — voicemaster interactions (panel, dashboard, setup).
 // Returns true when it handled the interaction (see events/interactionCreate.js).
 
 const {

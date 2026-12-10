@@ -1,4 +1,4 @@
 // Developed by Cosmin
-// paw — limit (prefix). Logic lives in services/chanAdmin.js
+// jingle balls — limit (prefix). Logic lives in services/chanAdmin.js
 
 module.exports = require('../../../services/chanAdmin').define('limit');

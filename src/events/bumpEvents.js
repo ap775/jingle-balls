@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · bump reminder: watches DISBOARD bumps and brings saved reminders back after a restart (see services/bumpReminder.js).
+// jingle balls · bump reminder: watches DISBOARD bumps and brings saved reminders back after a restart (see services/bumpReminder.js).
 
 const bump = require('../services/bumpReminder');
 

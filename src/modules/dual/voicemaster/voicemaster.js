@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — voicemaster (vm)
+// jingle balls — voicemaster (vm)
 // Private voice rooms: join the trigger channel and the room is yours.
 // /voicemaster setup    pick three channels, or let the bot build everything
 // /voicemaster config   see the current setup and repost the panel

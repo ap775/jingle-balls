@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — shared moderation result card
+// jingle balls — shared moderation result card
 // One compact green line ("Banned **user** · reason") with `-# by moderator`,
 // plus an optional author-only undo button that runs the existing reverse action.
 

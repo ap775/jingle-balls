@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · new-post alerts for YouTube, Reddit, Instagram, TikTok and X. Checks every minute which platforms are due.
+// jingle balls · new-post alerts for YouTube, Reddit, Instagram, TikTok and X. Checks every minute which platforms are due.
 
 const { PermissionFlagsBits, MessageFlags, Events, MediaGalleryBuilder, MediaGalleryItemBuilder } = require('discord.js');
 const ui = require('../services/ui');

@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · counter channels: voice channels whose name keeps a live number ("Members: 12480").
+// jingle balls · counter channels: voice channels whose name keeps a live number ("Members: 12480").
 // Discord lets a channel be renamed about twice every ten minutes, so names refresh on a timer and only when the number changed.
 
 const { ChannelType, PermissionFlagsBits: P } = require('discord.js');

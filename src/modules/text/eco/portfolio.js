@@ -1,4 +1,4 @@
 // Developed by Cosmin
-// paw · economy: portfolio
+// jingle balls · economy: portfolio
 
 module.exports = require('../../../services/economy/commands').build('portfolio');

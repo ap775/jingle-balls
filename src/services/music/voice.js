@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · music · voice state handling: bot kicked/disconnected, and leaving an empty channel
+// jingle balls · music · voice state handling: bot kicked/disconnected, and leaving an empty channel
 
 const E = require('./emojis');
 const { say, stopCollectors } = require('./events');

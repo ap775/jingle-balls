@@ -1,6 +1,6 @@
 // Developed by Cosmin
 
-// paw — i18n engine.
+// jingle balls — i18n engine.
 //
 //   const i18n = require('.');
 //   const tr = i18n.translator(ctx);          // ctx = message OR interaction

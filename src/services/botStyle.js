@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — the bot's universal name style.
+// jingle balls — the bot's universal name style.
 // Every server shows my name in Cherry Bomb with a pink → lavender gradient (the colours of my avatar).
 // Premium servers can change it with /customize. Servers that never chose one get this default, applied once:
 // the style is saved in bot_customization, so it is not patched again on the next start.
@@ -10,7 +10,7 @@ const config = require('../settings');
 const FONT_CHERRY_BOMB = 3;
 const EFFECT_GRADIENT = 2;
 
-/** Pink → lavender, taken from the avatar and the "paw" wordmark. */
+/** Pink → lavender, taken from the avatar and the "jingle balls" wordmark. */
 const DEFAULT_STYLE = Object.freeze({ font: FONT_CHERRY_BOMB, effect: EFFECT_GRADIENT, colors: [0xF6A8CC, 0xC9B7F4] });
 
 const fresh = () => ({ font: DEFAULT_STYLE.font, effect: DEFAULT_STYLE.effect, colors: [...DEFAULT_STYLE.colors] });

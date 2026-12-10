@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · bumpreminder (hybrid): thanks whoever bumps with DISBOARD and reminds the server two hours later.
+// jingle balls · bumpreminder (hybrid): thanks whoever bumps with DISBOARD and reminds the server two hours later.
 // ,bumpreminder setup [#channel] [@role]    ,bumpreminder role [@role]    ,bumpreminder thanks <on|off>
 // ,bumpreminder enable | disable | config
 

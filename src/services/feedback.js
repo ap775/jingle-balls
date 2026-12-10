@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · feedback / reviews.
+// jingle balls · feedback / reviews.
 // The panel shows the server's average rating and has 1–5 star buttons. A star opens a short form,
 // the review is posted as a card in the review channel, saved, and the panel's numbers update.
 

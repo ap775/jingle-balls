@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — /settings
+// jingle balls — /settings
 // Your own settings, shared by every server: language, Last.fm, help style, time zone, birthday,
 // privacy, AFK behaviour and reminders. Each page lists the settings with a button next to them.
 // Every confirmation is private (ephemeral), so only the person who changed something sees it.

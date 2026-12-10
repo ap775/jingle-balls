@@ -1,5 +1,5 @@
 {
-  "name": "paw",
+  "name": "jingle-balls",
   "version": "2.15.0",
   "main": "src/bootstrap.js",
   "scripts": {
@@ -16,7 +16,7 @@
   ],
   "author": "Cosmin <https://cosmin.bond>",
   "license": "ISC",
-  "description": "Paw, a multipurpose Discord bot: moderation, security, levels, economy, music and more",
+  "description": "Jingle Balls, a multipurpose Discord bot: moderation, security, levels, economy, music and more",
   "overrides": {
     "form-data": "^4.0.0"
   },

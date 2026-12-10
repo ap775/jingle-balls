@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · ,reddit  ·  /reddit   (data from SocialCrawl)
+// jingle balls · ,reddit  ·  /reddit   (data from SocialCrawl)
 
 const sc = require('../../../services/socialcrawl');
 const K = require('../../../services/socialKit');

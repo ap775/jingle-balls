@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · ,ip  ·  /ip
+// jingle balls · ,ip  ·  /ip
 // lookup <ip|host>   location, network and timezone      whois <ip>   registry record (RDAP)
 // abuse <ip>         abuse contact and reports            asn <ip|AS123>   network owner
 // ptr <ip>           reverse DNS                          ports <ip|host>  common open ports

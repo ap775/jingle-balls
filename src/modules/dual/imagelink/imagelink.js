@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — ,imagelink  ·  /imagelink
+// jingle balls — ,imagelink  ·  /imagelink
 // Turns an uploaded image into a permanent link (Discord's own attachment links expire after a day).
 // The image is re-hosted on catbox.moe; if that fails the Discord link is returned with a warning.
 // Plain text reply: a short line, the link (Discord previews the image), and the link again in a code block to copy.
@@ -26,7 +26,7 @@ async function host(att) {
   if (process.env.CATBOX_USERHASH) form.append('userhash', process.env.CATBOX_USERHASH);
   form.append('fileToUpload', new Blob([buf], { type: att.contentType || 'application/octet-stream' }), att.name || 'image.png');
 
-  const res = await fetch(HOST, { method: 'POST', body: form, headers: { 'User-Agent': 'paw-discord-bot' }, signal: AbortSignal.timeout(60000) });
+  const res = await fetch(HOST, { method: 'POST', body: form, headers: { 'User-Agent': 'jingle-balls-discord-bot' }, signal: AbortSignal.timeout(60000) });
   const out = (await res.text()).trim();
   if (!res.ok || !/^https:\/\/files\.catbox\.moe\/\S+$/.test(out)) throw new Error(out.slice(0, 100) || `host error ${res.status}`);
   return out;

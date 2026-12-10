@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — ticket lifecycle. Used by the button handler, the /ticket commands and the
+// jingle balls — ticket lifecycle. Used by the button handler, the /ticket commands and the
 // automation sweeper, so closing from a button, a command or a timer all behave the same.
 
 const { ChannelType, PermissionFlagsBits: P, MessageFlags } = require('discord.js');

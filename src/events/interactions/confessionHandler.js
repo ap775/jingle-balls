@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · confession buttons: cf:up:<id> and cf:down:<id> (votes), cf:ok|no|ban:<id> (review). Logic is in services/confessions.js.
+// jingle balls · confession buttons: cf:up:<id> and cf:down:<id> (votes), cf:ok|no|ban:<id> (review). Logic is in services/confessions.js.
 
 const { MessageFlags } = require('discord.js');
 const C = require('../../services/confessions');

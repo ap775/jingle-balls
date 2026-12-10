@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · music · resume
+// jingle balls · music · resume
 
 const { command } = require('../../../services/music/kit');
 const E = require('../../../services/music/emojis');

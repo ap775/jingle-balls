@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — gateway identify tweaks.
+// jingle balls — gateway identify tweaks.
 // Discord shows the "mobile" status icon for sessions that identify with the
 // browser property "Discord iOS". This must be applied before client.login().
 

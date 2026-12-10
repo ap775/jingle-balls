@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · ,socialcredits (owner) — how many SocialCrawl lookups are left. The balance check itself is free.
+// jingle balls · ,socialcredits (owner) — how many SocialCrawl lookups are left. The balance check itself is free.
 
 const config = require('../../settings');
 const ui = require('../../services/ui');

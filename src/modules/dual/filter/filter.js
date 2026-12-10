@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · music · filter (audio effects)
+// jingle balls · music · filter (audio effects)
 
 const { ContainerBuilder, ActionRowBuilder, ButtonBuilder, ButtonStyle, ComponentType, MessageFlags } = require('discord.js');
 const { command } = require('../../../services/music/kit');

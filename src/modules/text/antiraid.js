@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · ,antiraid — stop join floods
+// jingle balls · ,antiraid — stop join floods
 // antiraid               the panel
 // antiraid on|off
 // antiraid panic [min]   raid mode right now

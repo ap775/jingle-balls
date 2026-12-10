@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · shared connection settings for Sequelize (database/sequelize.js) and the raw pool (database/pg.js).
+// jingle balls · shared connection settings for Sequelize (database/sequelize.js) and the raw pool (database/pg.js).
 // DATABASE_URL     postgres://user:pass@host:5432/dbname
 // DATABASE_SSL     true | false. Leave empty to decide automatically:
 // hosted databases (Neon, Supabase, …) use SSL; localhost, private IPs and

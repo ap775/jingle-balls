@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — handles clicks on button role panels (custom id `hbr:<roleId>`).
+// jingle balls — handles clicks on button role panels (custom id `hbr:<roleId>`).
 
 const { MessageFlags } = require('discord.js');
 const ui = require('../../services/ui');

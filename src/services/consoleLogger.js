@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — startup console. Truecolor gradients, a shaded wordmark, aligned log
+// jingle balls — startup console. Truecolor gradients, a shaded wordmark, aligned log
 // lines with a running clock, and a closing "online" panel. Everything also
 // goes to logs/bot.log as plain text. Colour switches off by itself when the
 // output is piped or NO_COLOR is set (FORCE_COLOR turns it back on).

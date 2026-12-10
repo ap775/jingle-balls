@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · verification + join DM events.
+// jingle balls · verification + join DM events.
 // join    Unverified role + captcha ping, then the join DM
 // leave   forget a pending member
 // new channels are hidden from Unverified right away; a timer kicks members who never verify

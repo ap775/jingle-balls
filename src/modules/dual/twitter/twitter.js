@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · ,twitter  ·  /twitter   (data from SocialCrawl; X)
+// jingle balls · ,twitter  ·  /twitter   (data from SocialCrawl; X)
 
 const sc = require('../../../services/socialcrawl');
 const K = require('../../../services/socialKit');

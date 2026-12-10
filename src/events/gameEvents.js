@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · routes the buttons of /play games (custom ids start with "gm:").
+// jingle balls · routes the buttons of /play games (custom ids start with "gm:").
 
 function init(client) {
     client.on('interactionCreate', (interaction) => {

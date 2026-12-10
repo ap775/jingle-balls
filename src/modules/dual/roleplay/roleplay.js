@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — roleplay (hybrid). GIFs come from github.com/itsfizys/gifcdn.
+// jingle balls — roleplay (hybrid). GIFs come from github.com/itsfizys/gifcdn.
 // slash   /roleplay love hug user:@someone      (groups: love · mood · fun)
 // prefix  ,hug @user   ,wave   ,roleplay kiss @user   ,rp love pat <id>
 // For several people at once see /groupaction.

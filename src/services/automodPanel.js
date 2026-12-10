@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — Automod control panel (same live-panel pattern as Antinuke).
+// jingle balls — Automod control panel (same live-panel pattern as Antinuke).
 
 const ui = require('./ui');
 const K = require('./guardKit');

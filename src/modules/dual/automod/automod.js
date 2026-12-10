@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — /automod. Opens the control panel; `on` / `off` flip it without opening it.
+// jingle balls — /automod. Opens the control panel; `on` / `off` flip it without opening it.
 
 const { SlashCommandBuilder, PermissionFlagsBits } = require('discord.js');
 const ui = require('../../../services/ui');

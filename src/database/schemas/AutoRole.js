@@ -1,6 +1,6 @@
 // Developed by Cosmin
 // module : AutoRole
-// paw — roles given automatically to new humans / bots
+// jingle balls — roles given automatically to new humans / bots
 
 const { DataTypes } = require('sequelize');
 const BaseModel = require('../BaseModel');

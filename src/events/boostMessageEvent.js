@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — sends the boost message for every boost the server announces (including repeat boosts).
+// jingle balls — sends the boost message for every boost the server announces (including repeat boosts).
 // Needs the server's "boost" system messages switched on; boostUpdateEvent.js covers the first boost without them.
 
 const { MessageType } = require('discord.js');

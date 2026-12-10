@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · rank card. Avatar, level and rank on the right, a plain progress bar, and three small stats.
+// jingle balls · rank card. Avatar, level and rank on the right, a plain progress bar, and three small stats.
 // The accent colour is the one the member picked for their profile card.
 
 const { createCanvas, loadImage } = require('@napi-rs/canvas');

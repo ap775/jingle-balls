@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — per-user settings (help style, time zone, AFK behaviour, privacy, Last.fm). One row per Discord user, shared by every server.
+// jingle balls — per-user settings (help style, time zone, AFK behaviour, privacy, Last.fm). One row per Discord user, shared by every server.
 
 const { DataTypes } = require('sequelize');
 const BaseModel = require('../BaseModel');

@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — ,emoji  ·  /emoji
+// jingle balls — ,emoji  ·  /emoji
 // Enlarge custom emojis. Give some in the command, or reply to a message that has them
 // (in its text or its reactions). Page through them with the arrows; "Add" copies one into the server.
 

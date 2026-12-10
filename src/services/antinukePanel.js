@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — Antinuke control panel.
+// jingle balls — Antinuke control panel.
 // One live message: header with the master switch, a jump menu, and a body
 // that changes per section. All edits apply instantly; nothing needs a wizard.
 

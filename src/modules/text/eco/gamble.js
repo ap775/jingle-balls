@@ -1,4 +1,4 @@
 // Developed by Cosmin
-// paw · economy: gamble
+// jingle balls · economy: gamble
 
 module.exports = require('../../../services/economy/commands').build('gamble');

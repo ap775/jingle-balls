@@ -1,7 +1,7 @@
 // Developed by Cosmin
-// paw · music · command kit
+// jingle balls · music · command kit
 // One definition per command drives BOTH the slash command and the prefix command
-// (paw's "dual" modules), plus the shared checks every music command repeats:
+// (jingle balls's "dual" modules), plus the shared checks every music command repeats:
 // in a voice channel, player exists, same channel as the bot, control permission.
 
 const { SlashCommandBuilder, MessageFlags } = require('discord.js');

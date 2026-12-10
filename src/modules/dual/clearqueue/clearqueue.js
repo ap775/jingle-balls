@@ -1,11 +1,11 @@
 // Developed by Cosmin
-// paw · music · clearqueue
+// jingle balls · music · clearqueue
 
 const { command } = require('../../../services/music/kit');
 const E = require('../../../services/music/emojis');
 const { formatDuration, safeTitle } = require('../../../services/music/helpers');
 
-// `clear` is already the alias of purge in paw, so the queue version is `clearqueue`
+// `clear` is already the alias of purge in jingle balls, so the queue version is `clearqueue`
 module.exports = command({
     name: 'clearqueue',
     slash: false,   // prefix-only: frees a slash-command slot

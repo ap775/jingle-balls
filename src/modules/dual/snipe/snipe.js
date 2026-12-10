@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — snipe (hybrid), with subcommands.
+// jingle balls — snipe (hybrid), with subcommands.
 // ,snipe                 every saved one, paged
 // ,snipe latest          just the newest
 // ,snipe list            every saved one, paged

@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — honeypot
+// jingle balls — honeypot
 // honeypot setup              create a #honeypot channel and arm it
 // honeypot add #channel       arm an existing channel
 // honeypot remove             disarm (the channel stays)

@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · ,notify  — new-post alerts for this server
+// jingle balls · ,notify  — new-post alerts for this server
 // notify <platform> add <account> [#channel] [@role]
 // notify <platform> remove <account>
 // notify <platform> list          notify list   (everything)

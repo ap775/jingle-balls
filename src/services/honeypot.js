@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — honeypot. A channel nobody legitimate types in: compromised accounts and selfbots that post
+// jingle balls — honeypot. A channel nobody legitimate types in: compromised accounts and selfbots that post
 // there are punished on the spot. The warning message carries a live "Caught" counter.
 
 const { PermissionFlagsBits: P, MessageFlags } = require('discord.js');

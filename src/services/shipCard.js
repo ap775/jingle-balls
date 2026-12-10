@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — ship card. A soft dusty-rose canvas: two avatars, a dotted thread to a
+// jingle balls — ship card. A soft dusty-rose canvas: two avatars, a dotted thread to a
 // glowing compatibility ring in the middle, names below. Same pair = same
 // percentage, so a ship never changes its mind.
 // global AbortSignal

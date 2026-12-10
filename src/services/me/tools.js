@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · small personal tools. They need no server, so they work in DMs and anywhere else.
+// jingle balls · small personal tools. They need no server, so they work in DMs and anywhere else.
 // Each one is a prefix command: modules/text/me/<name>.js calls build('<name>').
 
 const crypto = require('crypto');
@@ -13,7 +13,7 @@ const E = (description, kind = 'base', extra = {}) => ui.embed({ kind, descripti
 const bad = (m, text, hint) => reply(m, E(`${text}${hint ? `\n-# ${hint}` : ''}`, 'error'));
 
 async function getJson(url, text = false) {
-    const res = await fetch(url, { headers: { 'user-agent': 'paw-bot/1.0', accept: 'application/json' }, signal: AbortSignal.timeout(8000) });
+    const res = await fetch(url, { headers: { 'user-agent': 'jingle-balls-bot/1.0', accept: 'application/json' }, signal: AbortSignal.timeout(8000) });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     return text ? JSON.parse(await res.text()) : res.json();
 }

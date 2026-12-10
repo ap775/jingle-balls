@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · /feedback  setup · panel · stats · config · reset
+// jingle balls · /feedback  setup · panel · stats · config · reset
 
 const { SlashCommandBuilder } = require('discord.js');
 const F = require('../../services/feedback');

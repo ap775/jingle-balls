@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — per-server bot customisation (accent colour, bio, name style, …)
+// jingle balls — per-server bot customisation (accent colour, bio, name style, …)
 
 const { DataTypes } = require('sequelize');
 const BaseModel = require('../BaseModel');

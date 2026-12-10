@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · music · shuffle
+// jingle balls · music · shuffle
 
 const { command } = require('../../../services/music/kit');
 const E = require('../../../services/music/emojis');

@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · music · get-or-create the guild player
+// jingle balls · music · get-or-create the guild player
 
 const { PermissionFlagsBits } = require('discord.js');
 const ui = require('./ui');

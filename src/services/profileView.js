@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · builds a member's profile: the card image and the small container around it.
+// jingle balls · builds a member's profile: the card image and the small container around it.
 
 const { AttachmentBuilder, MessageFlags, MediaGalleryBuilder, MediaGalleryItemBuilder } = require('discord.js');
 const ui = require('./ui');

@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · music
+// jingle balls · music
 // require('./services/music').init(client)   // before login
 // require('./services/music').start(client)  // once the client is ready
 // Without LAVALINK_HOSTS (or without the `poru` package) the bot still boots,

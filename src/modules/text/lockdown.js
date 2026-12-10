@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · ,lockdown — lock the whole server at once
+// jingle balls · ,lockdown — lock the whole server at once
 // lockdown                       the panel
 // lockdown on [time] [reason]    lock every public channel      e.g. lockdown on 30m raid in progress
 // lockdown off                   unlock, every channel goes back exactly as it was

@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — family system (hybrid).
+// jingle balls — family system (hybrid).
 // slash   /family marry|divorce|adopt|disown|runaway|profile|tree|relationship|proposals|adoptions|leave
 // prefix  ,family marry @user   ,fam tree   ,marry @user   ,adopt @user   ,divorce …
 // Errors, confirmations and settings are ephemeral on slash (they self-delete on prefix).

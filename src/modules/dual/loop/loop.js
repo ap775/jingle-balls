@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · music · loop
+// jingle balls · music · loop
 
 const { command } = require('../../../services/music/kit');
 const E = require('../../../services/music/emojis');

@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — jailed: who is in jail right now (paged)
+// jingle balls — jailed: who is in jail right now (paged)
 
 const { MessageFlags } = require('discord.js');
 const ui = require('../../services/ui');

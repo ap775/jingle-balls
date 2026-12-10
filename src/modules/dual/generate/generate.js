@@ -1,7 +1,7 @@
 // Developed by Cosmin
-// paw — generate discord <thing>. Fake Discord screenshots, drawn locally (no AI).
-// Slash:  /generate discord message text:hi badges:nitro,staff tag:PAW
-// Prefix: ,generate discord message hi there --badges nitro,staff --tag PAW
+// jingle balls — generate discord <thing>. Fake Discord screenshots, drawn locally (no AI).
+// Slash:  /generate discord message text:hi badges:nitro,staff tag:JINGLE
+// Prefix: ,generate discord message hi there --badges nitro,staff --tag JINGLE
 // Output is just the image with a tiny "-#" line above it. No container.
 
 const { SlashCommandBuilder, AttachmentBuilder } = require('discord.js');
@@ -21,7 +21,7 @@ const person = (s) => s
   .addAttachmentOption(o => o.setName('avatar').setDescription('Avatar image to use instead'))
   .addStringOption(o => o.setName('color').setDescription('Name colour as hex, like #ff66aa'))
   .addStringOption(o => o.setName('badges').setDescription('Badge keys, comma separated. See /generate discord badges'))
-  .addStringOption(o => o.setName('tag').setDescription('Server tag text, 2 to 4 letters, like PAW'))
+  .addStringOption(o => o.setName('tag').setDescription('Server tag text, 2 to 4 letters, like JINGLE'))
   .addAttachmentOption(o => o.setName('tag_icon').setDescription('Small icon shown inside the server tag'))
   .addBooleanOption(o => o.setName('bot').setDescription('Show the APP label'))
   .addStringOption(o => o.setName('time').setDescription('Time text, like "Today at 4:20 PM"'));
@@ -50,7 +50,7 @@ const data = new SlashCommandBuilder().setName('generate').setDescription('Make 
 
 const FLAG = /(?:^|\s)--([a-z][a-z_-]*)(?=\s|$)/gi;
 
-/** "hello world --badges nitro --tag PAW" → { rest: 'hello world', flags: { badges: 'nitro', tag: 'PAW' } } */
+/** "hello world --badges nitro --tag JINGLE" → { rest: 'hello world', flags: { badges: 'nitro', tag: 'JINGLE' } } */
 function splitFlags(raw) {
   const flags = {}; const marks = []; let m;
   while ((m = FLAG.exec(raw))) marks.push({ key: m[1].toLowerCase().replace(/-/g, '_'), start: m.index, end: m.index + m[0].length });
@@ -152,7 +152,7 @@ function badgeList() {
     ...lines,
     '',
     'Example: `badges:nitro,bravery,staff`',
-    '-# also: tag:PAW adds a server tag · bot:true adds the APP label',
+    '-# also: tag:JINGLE adds a server tag · bot:true adds the APP label',
   ].join('\n');
 }
 
@@ -161,8 +161,8 @@ function usage() {
     '**generate discord** — fake screenshots, made by jingle balls',
     '`message` `reply` `convo` `quote` `profile` `minimized-profile` `apply` `user-switcher` `badges`',
     '',
-    'Prefix: `,generate discord message hello --badges nitro --tag PAW`',
-    'Slash: `/generate discord message text:hello badges:nitro tag:PAW`',
+    'Prefix: `,generate discord message hello --badges nitro --tag JINGLE`',
+    'Slash: `/generate discord message text:hello badges:nitro tag:JINGLE`',
     'Everything after `--` is optional: name, color, avatar, badges, tag, tag_icon, bot, time',
     'Run `generate discord badges` to see every badge key.',
   ].join('\n');
@@ -176,7 +176,7 @@ module.exports = {
   description: 'Make fake Discord screenshots (message, reply, convo, quote, profile, apply, user-switcher)',
   aliases: ['gen', 'fake'],
   category: 'fun',
-  usage: 'generate discord <message|reply|convo|quote|profile|minimized-profile|apply|user-switcher|badges> <text> [--badges nitro] [--tag PAW]',
+  usage: 'generate discord <message|reply|convo|quote|profile|minimized-profile|apply|user-switcher|badges> <text> [--badges nitro] [--tag JINGLE]',
 
   async execute(ctx, args = []) {
     const isSlash = ctx.isChatInputCommand?.();

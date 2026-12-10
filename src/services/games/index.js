@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · two player mini games for /play. They work in DMs, on a user install and in servers.
+// jingle balls · two player mini games for /play. They work in DMs, on a user install and in servers.
 // Buttons carry `gm:<gameId>:<action>[:arg]`. A game lives in memory and ends after 5 idle minutes.
 // Games: tictactoe, connect4, rps (best of 3), quickdraw, trivia. Without an opponent the bot plays (trivia is solo).
 
@@ -253,7 +253,7 @@ async function begin(g, reply) {
 async function play(interaction, type, opponent) {
     const me = interaction.user;
     const t = TYPES[type];
-    if (opponent?.bot) opponent = null;                         // other bots can't play, paw plays instead
+    if (opponent?.bot) opponent = null;                         // other bots can't play, jingle balls plays instead
     if (opponent && opponent.id === me.id) return interaction.reply({ embeds: [E('You can\'t play against yourself.', 'error')], ephemeral: true });
     if (type === 'quickdraw' && !opponent) return interaction.reply({ embeds: [E('Quick draw needs an opponent. Pick someone with the `opponent` option.', 'error')], ephemeral: true });
 

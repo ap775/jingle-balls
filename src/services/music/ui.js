@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · music · UI
+// jingle balls · music · UI
 // containers, status lines, now playing controls and the queue pages
 
 const {

@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — noprefix (nop)
+// jingle balls — noprefix (nop)
 // Owner command: let trusted users run commands without the prefix.
 // noprefix add <@user/ID> <plan>     plans: 1d · 1m (30 days) · 1y (365 days) · permanent
 // noprefix remove <@user/ID>

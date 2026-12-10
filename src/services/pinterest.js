@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · Pinterest client. Uses the same public JSON endpoints the website uses, so no key is needed.
+// jingle balls · Pinterest client. Uses the same public JSON endpoints the website uses, so no key is needed.
 // If Pinterest blocks your host, set PINTEREST_COOKIE in .env (the value of a _pinterest_sess cookie).
 
 const config = require('../settings');

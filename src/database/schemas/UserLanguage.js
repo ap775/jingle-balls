@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — per-user language preference.
+// jingle balls — per-user language preference.
 // One row per Discord USER (never per guild), so the choice follows the user
 // into every server and DM, and two members of the same server can use
 // different languages without ever touching each other's setting.

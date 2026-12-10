@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — massrole (mr): give or take a role from humans / bots / everyone. Prefix only.
+// jingle balls — massrole (mr): give or take a role from humans / bots / everyone. Prefix only.
 // massrole humans @role      massrole remove bots @role
 
 const ui = require('../../../services/ui');

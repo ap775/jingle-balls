@@ -1,4 +1,4 @@
 // Developed by Cosmin
-// paw — unlockthread (hybrid). Logic lives in services/chanTools.js
+// jingle balls — unlockthread (hybrid). Logic lives in services/chanTools.js
 
 module.exports = require('../../../services/chanTools').define('unlockthread');

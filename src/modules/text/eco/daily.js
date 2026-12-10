@@ -1,4 +1,4 @@
 // Developed by Cosmin
-// paw · economy: daily
+// jingle balls · economy: daily
 
 module.exports = require('../../../services/economy/commands').build('daily');

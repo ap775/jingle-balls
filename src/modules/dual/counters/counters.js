@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · counters (hybrid): voice channels that show live numbers.
+// jingle balls · counters (hybrid): voice channels that show live numbers.
 // ,counters add <members|humans|bots|boosts|channels|roles> [text with {count}]
 // ,counters list    ,counters template <type> <text>    ,counters remove <type>    ,counters refresh
 

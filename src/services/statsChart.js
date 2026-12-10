@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · server + member analytics cards.
+// jingle balls · server + member analytics cards.
 // Dark rounded panels, Outfit type, cream numbers on black chips, a smooth line chart and a
 // "Powered by" footer with the bot's avatar. Everything is drawn on a 1200-wide grid and scaled down.
 
@@ -11,13 +11,13 @@ let fontsReady = false;
 function ensureFonts() {
     if (fontsReady) return;
     fontsReady = true;
-    for (const [file, name] of [['Outfit-Regular.ttf', 'Paw Sans'], ['Outfit-Bold.ttf', 'Paw Sans Bold']]) {
+    for (const [file, name] of [['Outfit-Regular.ttf', 'Jingle Sans'], ['Outfit-Bold.ttf', 'Jingle Sans Bold']]) {
         try { GlobalFonts.registerFromPath(path.join(FONT_DIR, file), name); }
         catch (err) { console.error(`[stats] font ${file} failed:`, err.message); }
     }
 }
-const REG = '"Paw Sans", sans-serif';
-const BOLD = '"Paw Sans Bold", "Paw Sans", sans-serif';
+const REG = '"Jingle Sans", sans-serif';
+const BOLD = '"Jingle Sans Bold", "Jingle Sans", sans-serif';
 
 const COLORS = {
     page: '#0b0b0c', panel: '#121214', edge: '#202023', chip: '#050505', chipEdge: '#25252a',

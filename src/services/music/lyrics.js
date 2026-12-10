@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · music · lyrics lookup: lrclib -> lyrics.ovh -> Genius (optional)
+// jingle balls · music · lyrics lookup: lrclib -> lyrics.ovh -> Genius (optional)
 
 const config = require('../../settings');
 
@@ -22,7 +22,7 @@ function cleanQuery(track) {
 }
 
 async function getJson(url, ms = 8000) {
-    const res = await fetch(url, { headers: { 'User-Agent': 'paw-music-bot' }, signal: AbortSignal.timeout(ms) });
+    const res = await fetch(url, { headers: { 'User-Agent': 'jingle-balls-music-bot' }, signal: AbortSignal.timeout(ms) });
     return res.ok ? res.json() : null;
 }
 

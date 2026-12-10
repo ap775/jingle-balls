@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · stocks cards (Components V2): the market list with pages, and one stock's detail.
+// jingle balls · stocks cards (Components V2): the market list with pages, and one stock's detail.
 // Pure views: no database, no commands. services/economy/commands.js decides what to show.
 
 const {
@@ -23,7 +23,7 @@ function arrow(change) {
     return change > 0 ? (icon('eco_up') || '🟢') : (icon('eco_down') || '🔴');
 }
 
-/** One row of the list: `⌃ [PAW] Paw Corp — 102 (+0.76%) · Conglomerate` */
+/** One row of the list: `⌃ [JINGLE] Jingle Balls Corp — 102 (+0.76%) · Conglomerate` */
 function line(a, at) {
     const ch = D.changeTick(a, at);
     return `${arrow(ch)} ${ticker(a)} **${a.name}** — ${D.n(D.price(a, at))} (${pct(ch)}) · ${a.sector}`;

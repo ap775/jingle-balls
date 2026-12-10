@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · ,image <effect> — change a picture
+// jingle balls · ,image <effect> — change a picture
 // image                       the list of effects
 // image grayscale             effect on the attached image, the image you replied to, a mentioned member's avatar, or yours
 // image blur 12               effects take an optional amount

@@ -53,7 +53,7 @@ module.exports = {
                     srlimit: 10
                 },
                 headers: {
-                    'User-Agent': 'paw/1.0'
+                    'User-Agent': 'jingle-balls/1.0'
                 },
                 timeout: 8000
             });
@@ -97,7 +97,7 @@ module.exports = {
                         format: 'json'
                     },
                     headers: {
-                        'User-Agent': 'paw/1.0'
+                        'User-Agent': 'jingle-balls/1.0'
                     },
                     timeout: 8000
                 });
@@ -122,7 +122,7 @@ module.exports = {
                         format: 'json'
                     },
                     headers: {
-                        'User-Agent': 'paw/1.0'
+                        'User-Agent': 'jingle-balls/1.0'
                     },
                     timeout: 8000
                 }).catch(() => null);

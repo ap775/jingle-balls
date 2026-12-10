@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · Last.fm API (https://www.last.fm/api). Free key; the secret is only used to sign `login` and love/unlove.
+// jingle balls · Last.fm API (https://www.last.fm/api). Free key; the secret is only used to sign `login` and love/unlove.
 
 const crypto = require('crypto');
 const config = require('../settings');

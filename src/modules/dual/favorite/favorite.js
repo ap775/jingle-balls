@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · music · favorite
+// jingle balls · music · favorite
 
 const { SlashCommandBuilder } = require('discord.js');
 const { Ctx, guard, MSG } = require('../../../services/music/kit');

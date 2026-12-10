@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · network lookups for the `ip` and `domain` commands.
+// jingle balls · network lookups for the `ip` and `domain` commands.
 // Free public sources only: RDAP (registries), Cloudflare DNS-over-HTTPS, ipwho.is, crt.sh, BGPView.
 // Optional: ABUSEIPDB_KEY for real abuse scores.
 
@@ -14,7 +14,7 @@ async function get(url, { timeout = 9000, headers = {}, json = true, okStatus = 
   const ctl = new AbortController();
   const t = setTimeout(() => ctl.abort(), timeout);
   try {
-    const res = await fetch(url, { signal: ctl.signal, headers: { 'user-agent': 'paw-bot/1.0', accept: 'application/json', ...headers }, redirect: 'follow' });
+    const res = await fetch(url, { signal: ctl.signal, headers: { 'user-agent': 'jingle-balls-bot/1.0', accept: 'application/json', ...headers }, redirect: 'follow' });
     if (!res.ok && !okStatus.includes(res.status)) { const e = new Error(`HTTP ${res.status}`); e.status = res.status; throw e; }
     if (!res.ok) return { status: res.status, data: null };
     return { status: res.status, data: json ? await res.json() : await res.text() };

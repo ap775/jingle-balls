@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · music · now playing card
+// jingle balls · music · now playing card
 // A 1100x420 "aurora + vinyl" card:
 // - the artwork is blurred into a soft aurora background and its colours tint
 // the glow, the waveform and every accent
@@ -221,7 +221,7 @@ function hashString(str) {
 
 /** A stable, natural-looking waveform for a track (same song -> same shape). */
 function waveformFor(seedText, count) {
-    const rand = mulberry32(hashString(seedText || 'paw'));
+    const rand = mulberry32(hashString(seedText || 'jingle balls'));
     const p1 = rand() * Math.PI * 2;
     const p2 = rand() * Math.PI * 2;
     const p3 = rand() * Math.PI * 2;

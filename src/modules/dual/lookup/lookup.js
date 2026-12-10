@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · ,lookup  ·  /lookup   browse released usernames and vanity codes (captcha first)
+// jingle balls · ,lookup  ·  /lookup   browse released usernames and vanity codes (captcha first)
 
 const { SlashCommandBuilder } = require('discord.js');
 const gate = require('../../../services/lookupGate');

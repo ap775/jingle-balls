@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — ,claim is a shortcut for `ticket claim` (works inside ticket channels).
+// jingle balls — ,claim is a shortcut for `ticket claim` (works inside ticket channels).
 
 module.exports = {
     name: 'claim',

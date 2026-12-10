@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — removes stale Join-to-Create channels left over from before a restart.
+// jingle balls — removes stale Join-to-Create channels left over from before a restart.
 
 const { Events } = require('discord.js');
 

@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · antiraid, lockdown and permission guard events.
+// jingle balls · antiraid, lockdown and permission guard events.
 
 const { Events } = require('discord.js');
 const raid = require('../../services/antiraid');

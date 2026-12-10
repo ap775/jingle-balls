@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · how counts are shown to people: 2.4K servers, 130K users, 480 commands.
+// jingle balls · how counts are shown to people: 2.4K servers, 130K users, 480 commands.
 // The console keeps the exact numbers.
 
 const nf = new Intl.NumberFormat('en', { notation: 'compact', maximumFractionDigits: 1 });

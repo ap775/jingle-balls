@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · image effects. All drawn locally with @napi-rs/canvas, no keys needed (background removal aside).
+// jingle balls · image effects. All drawn locally with @napi-rs/canvas, no keys needed (background removal aside).
 // run(name, canvas, arg) → a new canvas.
 
 const path = require('path');

@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — channel tools: lock, unlock, hide, unhide, lockthread, unlockthread,
+// jingle balls — channel tools: lock, unlock, hide, unhide, lockthread, unlockthread,
 // hidethread, unhidethread, clone, nuke.  One spec table, one `define()`.
 // Design notes (these are the fixes over the old lock/hide behaviour):
 // - Un-doing a lock/hide sets the overwrite back to NEUTRAL (null), never to

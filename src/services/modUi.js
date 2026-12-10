@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — moderation reply helpers (compact result card + author-only undo)
+// jingle balls — moderation reply helpers (compact result card + author-only undo)
 
 const { MessageFlags } = require('discord.js');
 const ui = require('./ui');

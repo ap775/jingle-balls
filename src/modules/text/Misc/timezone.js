@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — timezone: save yours, see anyone's local time.
+// jingle balls — timezone: save yours, see anyone's local time.
 // timezone · timezone @user · timezone set <zone> · timezone clear · timezone tokyo (just looks, saves nothing)
 
 module.exports = {

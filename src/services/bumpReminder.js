@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · bump reminder.
+// jingle balls · bump reminder.
 // Watches for a successful DISBOARD /bump, thanks whoever did it, and reminds the server two hours later
 // (DISBOARD allows one bump every two hours). Reminder times are saved, so a restart does not lose them.
 

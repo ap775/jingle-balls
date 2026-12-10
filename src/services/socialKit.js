@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · shared building blocks for the instagram / tiktok / twitter / reddit commands.
+// jingle balls · shared building blocks for the instagram / tiktok / twitter / reddit commands.
 // makeCommand({...}) builds a hybrid command (prefix + slash) from a list of sub-commands.
 // profileCard, viewPosts and sendMedia give every platform the same look.
 

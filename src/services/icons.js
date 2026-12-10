@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · icon lookup. icon('verified') gives the custom emoji from services/emojiMap when one is set,
+// jingle balls · icon lookup. icon('verified') gives the custom emoji from services/emojiMap when one is set,
 // otherwise the plain-text fallback from services/emojiMap.js (empty for decorative icons).
 
 const emojis = require('./emojiMap');

@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — ,transfer is a shortcut for `ticket transfer` (works inside ticket channels).
+// jingle balls — ,transfer is a shortcut for `ticket transfer` (works inside ticket channels).
 
 module.exports = {
     name: 'transfer',

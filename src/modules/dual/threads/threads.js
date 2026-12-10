@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · ,threads  ·  /threads   (data from SocialCrawl)
+// jingle balls · ,threads  ·  /threads   (data from SocialCrawl)
 
 const sc = require('../../../services/socialcrawl');
 const K = require('../../../services/socialKit');

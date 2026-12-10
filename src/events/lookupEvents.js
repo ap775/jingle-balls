@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · records names the bot sees being released, for the lookup panel.
+// jingle balls · records names the bot sees being released, for the lookup panel.
 // - a member changes their username  → the old username is released
 // - a server changes or loses its vanity code → the old code is released
 // Both are only what this bot can see, and a name may already be taken again.

@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · AI reply cards: a titled container, a footer line (model · time · page) and ◀ ▶ Reply buttons.
+// jingle balls · AI reply cards: a titled container, a footer line (model · time · page) and ◀ ▶ Reply buttons.
 
 const { MessageFlags, ModalBuilder, TextInputBuilder, TextInputStyle, ActionRowBuilder,
   MediaGalleryBuilder, MediaGalleryItemBuilder, AttachmentBuilder, FileBuilder } = require('discord.js');

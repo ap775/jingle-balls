@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — shared UI kit for the Antinuke and Automod panels.
+// jingle balls — shared UI kit for the Antinuke and Automod panels.
 // Uses the newer Discord components:
 // • Section rows with a button accessory  → toggle switches
 // • Modals built from Labels              → radio groups, checkboxes, channel pickers

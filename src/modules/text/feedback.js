@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · ,feedback  setup · panel · stats · config · reset   (also /feedback)
+// jingle balls · ,feedback  setup · panel · stats · config · reset   (also /feedback)
 
 const F = require('../../services/feedback');
 

@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · storage for the per-server economy.
+// jingle balls · storage for the per-server economy.
 // Tables: eco_guild (settings), eco_user (wallet, bank, job, streak), eco_cd (cooldowns and timed flags),
 // eco_inv (items people own), eco_shop (items admins added, premium servers), eco_invest (market holdings).
 // Money only moves through atomic UPDATEs that refuse to go below zero, so two quick commands can't double spend.
@@ -44,7 +44,7 @@ async function init() {
     // shares are locked for a while after buying; the lock belongs to the whole position in that stock
     await pool.query('ALTER TABLE eco_invest ADD COLUMN IF NOT EXISTS locked_until TIMESTAMPTZ');
 }
-const dbReady = init().then(() => pool.query("UPDATE eco_invest SET asset = 'jingle' WHERE asset IN ('hope', 'evoke', 'reze', 'grace', 'paw')").catch(() => {}));
+const dbReady = init().then(() => pool.query("UPDATE eco_invest SET asset = 'jingle' WHERE asset IN ('hope', 'evoke', 'reze', 'grace', 'jingle balls')").catch(() => {}));
 
 // server settings
 

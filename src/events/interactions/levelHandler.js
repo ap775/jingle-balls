@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · buttons, menus and modals of the level setup panel and the level-up embed editor (`lvl:<action>`).
+// jingle balls · buttons, menus and modals of the level setup panel and the level-up embed editor (`lvl:<action>`).
 
 const { ActionRowBuilder, ModalBuilder, TextInputBuilder, TextInputStyle, MessageFlags, PermissionFlagsBits } = require('discord.js');
 const kit = require('../../services/ui');

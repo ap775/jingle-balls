@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · economy numbers and catalogues. Everything that balances the economy lives here, change it in one place.
+// jingle balls · economy numbers and catalogues. Everything that balances the economy lives here, change it in one place.
 
 const MIN = 60000, HOUR = 3600000, DAY = 86400000;
 
@@ -122,7 +122,7 @@ const wiggle = (x, seed) => {
     return (hash(i, seed) * 2 - 1) * (1 - u) + (hash(i + 1, seed) * 2 - 1) * u;
 };
 /** MARKET_SEED (optional) makes this bot's market its own: nobody can work the prices out from the code. */
-const SALT = [...String(process.env.MARKET_SEED || 'paw')].reduce((h, c) => (h * 31 + c.charCodeAt(0)) | 0, 7);
+const SALT = [...String(process.env.MARKET_SEED || 'jingle balls')].reduce((h, c) => (h * 31 + c.charCodeAt(0)) | 0, 7);
 const seedOf = (a) => [...a.id].reduce((h, c) => (h * 31 + c.charCodeAt(0)) | 0, SALT);
 
 /** The fair price at a moment (a decimal). Moves a little every few minutes, never follows a pattern. */

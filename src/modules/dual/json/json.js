@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — /json send  ·  ,json send #channel
+// jingle balls — /json send  ·  ,json send #channel
 // Send a message designed in Discohook (discohook.app) through the bot instead of a webhook.
 // Paste the JSON in a form, attach a .json file, or (slash) pick the file in the command.
 

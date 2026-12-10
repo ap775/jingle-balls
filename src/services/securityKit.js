@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · shared helpers for antiraid, lockdown and the permission guard.
+// jingle balls · shared helpers for antiraid, lockdown and the permission guard.
 
 const D = require('discord.js');
 const ui = require('./ui');

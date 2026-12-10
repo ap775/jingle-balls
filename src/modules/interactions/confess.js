@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · /confess: send an anonymous confession to the server's confession channel.
+// jingle balls · /confess: send an anonymous confession to the server's confession channel.
 
 const { SlashCommandBuilder } = require('discord.js');
 const C = require('../../services/confessions');

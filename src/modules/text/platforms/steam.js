@@ -1,4 +1,4 @@
 // Developed by Cosmin
-// paw · platform: steam (prefix only)
+// jingle balls · platform: steam (prefix only)
 
 module.exports = require('../../../services/platforms').build('steam');

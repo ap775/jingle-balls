@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · birthday helpers: reading dates, working out the next one, and the announcement embed.
+// jingle balls · birthday helpers: reading dates, working out the next one, and the announcement embed.
 
 const ui = require('./ui');
 const { icon } = require('./icons');

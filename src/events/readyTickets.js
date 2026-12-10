@@ -1,6 +1,6 @@
 // Developed by Cosmin
 // module : readyTickets
-// paw — starts the ticket automation sweeper once the bot is ready.
+// jingle balls — starts the ticket automation sweeper once the bot is ready.
 
 const { Events } = require('discord.js');
 

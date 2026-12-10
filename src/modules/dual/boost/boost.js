@@ -1,6 +1,6 @@
 // Developed by Cosmin
 // module : boost
-// paw — boost message: thank people who boost the server.
+// jingle balls — boost message: thank people who boost the server.
 // Same panel as welcome and farewell (see services/greeter.js).
 
 const { SlashCommandBuilder } = require('discord.js');

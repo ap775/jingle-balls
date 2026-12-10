@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — ticket panels.
+// jingle balls — ticket panels.
 // One row per panel ("support", "billing" …). A server can have several, each with
 // its own channel, roles, options, automation and messages. Everything configurable
 // lives in `data` (JSONB, merged over the defaults in services/ticketStore.js), so adding

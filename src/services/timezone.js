@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — timezone: save your own, look at anyone else's.
+// jingle balls — timezone: save your own, look at anyone else's.
 // timezone                 your local time
 // timezone @user           their local time
 // timezone set <zone>      Europe/London, Asia/Kolkata, tokyo ...

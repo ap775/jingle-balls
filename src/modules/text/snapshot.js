@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — snapshot: back up a server's structure and load it anywhere.
+// jingle balls — snapshot: back up a server's structure and load it anywhere.
 // snapshot create [name]     snapshot list     snapshot info <id>     snapshot delete <id>
 // snapshot load <id>         snapshot access <owner|admins>
 

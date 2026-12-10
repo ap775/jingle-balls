@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · level leaderboard: top members by XP, paged, with the asker's own place at the bottom.
+// jingle balls · level leaderboard: top members by XP, paged, with the asker's own place at the bottom.
 
 const { ContainerBuilder, TextDisplayBuilder, SeparatorBuilder, SeparatorSpacingSize, SectionBuilder, ThumbnailBuilder } = require('discord.js');
 const { createPaginationSession } = require('./pagination');

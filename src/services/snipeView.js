@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — snipe and editsnipe views (shared by both commands).
+// jingle balls — snipe and editsnipe views (shared by both commands).
 // latest · list · user · channel · files · number · clear
 
 const { ContainerBuilder, TextDisplayBuilder, SeparatorBuilder, SeparatorSpacingSize, MessageFlags, PermissionFlagsBits } = require('discord.js');

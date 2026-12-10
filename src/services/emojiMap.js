@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · emoji lookup.
+// jingle balls · emoji lookup.
 // media/emojis.json is optional. Leave a key empty and the bot shows plain text instead
 // (see FALLBACK below). To use your own emojis, put the full tag in emojis.json, for example
 // "success": "<:success:123456789012345678>"

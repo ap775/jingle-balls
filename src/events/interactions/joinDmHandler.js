@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · join DM panel. jdm:<action>
+// jingle balls · join DM panel. jdm:<action>
 
 const { ActionRowBuilder, ModalBuilder, TextInputBuilder, TextInputStyle, MessageFlags } = require('discord.js');
 const ui = require('../../services/ui');

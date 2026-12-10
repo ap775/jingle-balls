@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · hot reloader
+// jingle balls · hot reloader
 // Re-reads source files while the bot is running.
 // - command files (modules/interactions, modules/text, modules/dual) are re-registered
 // - event files (events/*.js) are swapped in place (bootstrap resolves them from require.cache)

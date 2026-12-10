@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · profileedit: opens the profile editor (same as `profile edit`).
+// jingle balls · profileedit: opens the profile editor (same as `profile edit`).
 
 module.exports = {
     name: 'profileedit',

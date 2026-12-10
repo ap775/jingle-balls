@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · container accents. Components V2 containers stay clean (no stripe) except for:
+// jingle balls · container accents. Components V2 containers stay clean (no stripe) except for:
 // · events: success, warning and error, in soft pastel colours
 // · a few containers on purpose in white (like "added to queue")
 // · music, which paints the stripe from the cover art with container.paint(color)

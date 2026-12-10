@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · music · now playing
+// jingle balls · music · now playing
 // One card per track: cover art, a drawn progress bar tinted from the cover, a few quick buttons and
 // "Open music controls" which shows a private panel with every control (playback, queue, lyrics, filters...).
 

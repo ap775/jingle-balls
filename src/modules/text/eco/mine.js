@@ -1,4 +1,4 @@
 // Developed by Cosmin
-// paw · economy: mine
+// jingle balls · economy: mine
 
 module.exports = require('../../../services/economy/commands').build('mine');

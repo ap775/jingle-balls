@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — help engine.
+// jingle balls — help engine.
 // `registry` holds the raw command data; CATEGORIES groups it into five
 // modules. The whole menu is ONE container. Home: banner, tagline, links,
 // stats with the bot avatar, the dropdown and a footer. A module page: title,

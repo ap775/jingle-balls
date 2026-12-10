@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · ,verify — captcha verification
+// jingle balls · ,verify — captcha verification
 // verify setup            the configuration panel
 // verify enable|disable   switch it on or off
 // verify send             post the Verify panel in the verify channel

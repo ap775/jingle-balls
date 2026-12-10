@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · small formatting helpers shared by the ip / domain / lookup commands.
+// jingle balls · small formatting helpers shared by the ip / domain / lookup commands.
 
 const ui = require('./ui');
 const { icon, pre } = require('./icons');

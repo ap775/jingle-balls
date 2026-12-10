@@ -1,4 +1,4 @@
 // Developed by Cosmin
-// paw · platform: manga (prefix only)
+// jingle balls · platform: manga (prefix only)
 
 module.exports = require('../../../services/platforms').build('manga');

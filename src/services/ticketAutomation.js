@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — ticket automation: inactivity warnings, auto-close, auto-delete and
+// jingle balls — ticket automation: inactivity warnings, auto-close, auto-delete and
 // scheduled deletes. One sweep a minute; it needs no message listener because a
 // text channel already knows the time of its last message (channel.lastMessageId).
 

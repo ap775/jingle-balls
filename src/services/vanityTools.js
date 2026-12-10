@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · vanity invite checks and the watcher that tells people when a code frees up.
+// jingle balls · vanity invite checks and the watcher that tells people when a code frees up.
 // Uses Discord's public invite lookup, so no login and no user token are involved.
 
 const db = require('../database/lookup');
@@ -11,13 +11,13 @@ const API = 'https://discord.com/api/v10/invites/';
 
 function clean(input) {
   const s = String(input ?? '').trim().replace(/^(https?:\/\/)?(www\.)?(discord\.gg|discord(app)?\.com\/invite)\//i, '').replace(/^\/+|\/+$/g, '').split(/[/?#\s]/)[0];
-  if (!CODE_RE.test(s)) throw new LookupError('A vanity code is 2 to 32 letters, numbers or hyphens, like `paw`.');
+  if (!CODE_RE.test(s)) throw new LookupError('A vanity code is 2 to 32 letters, numbers or hyphens, like `jingle balls`.');
   return s.toLowerCase();
 }
 
 /** @returns { state: 'taken'|'invite'|'free', guild?, members?, online? } */
 async function check(code) {
-  const res = await fetch(`${API}${encodeURIComponent(code)}?with_counts=true`, { headers: { 'user-agent': 'paw-bot/1.0' } }).catch(() => null);
+  const res = await fetch(`${API}${encodeURIComponent(code)}?with_counts=true`, { headers: { 'user-agent': 'jingle-balls-bot/1.0' } }).catch(() => null);
   if (!res) throw new LookupError('Could not reach Discord. Try again in a moment.');
   if (res.status === 404) return { state: 'free' };
   if (res.status === 429) { const j = await res.json().catch(() => ({})); throw new LookupError(`Discord asked us to slow down. Try again in ${Math.ceil(j.retry_after ?? 5)}s.`); }

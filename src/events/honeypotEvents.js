@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — honeypot: watch the trap channel.
+// jingle balls — honeypot: watch the trap channel.
 
 const { Events } = require('discord.js');
 const H = require('../services/honeypot');

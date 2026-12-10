@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · ,tiktok  ·  /tiktok   (data from SocialCrawl)
+// jingle balls · ,tiktok  ·  /tiktok   (data from SocialCrawl)
 
 const sc = require('../../../services/socialcrawl');
 const K = require('../../../services/socialKit');

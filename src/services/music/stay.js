@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · music · 24/7 mode + voice channel status
+// jingle balls · music · 24/7 mode + voice channel status
 // 24/7      the bot stays in one voice channel: no leaving when alone, `stop` / `disconnect` keep it there,
 // it rejoins after a restart, a kick or a move.
 // status    the voice channel's status line follows the player: Playing or Idle (custom emojis).

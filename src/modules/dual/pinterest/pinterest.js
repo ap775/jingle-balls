@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · ,pinterest  ·  /pinterest
+// jingle balls · ,pinterest  ·  /pinterest
 // search <query>        browse pins
 // random <query>        one random pin
 // pin <link|id>         one pin, with its picture or video

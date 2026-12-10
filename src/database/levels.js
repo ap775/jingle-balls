@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · levels. XP per member per server, reward roles, ignored channels/roles and XP boosts.
+// jingle balls · levels. XP per member per server, reward roles, ignored channels/roles and XP boosts.
 
 const { pool, getOne, getAll, run } = require('./pg');
 

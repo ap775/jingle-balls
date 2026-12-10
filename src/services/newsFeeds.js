@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw — news sources. Every fetcher returns the same shape:
+// jingle balls — news sources. Every fetcher returns the same shape:
 // { title, summary, url, source, image, date }
 
 const axios = require('axios');

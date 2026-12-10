@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · music · play
+// jingle balls · music · play
 
 const { command } = require('../../../services/music/kit');
 const { ensurePlayer, enqueue } = require('../../../services/music/session');

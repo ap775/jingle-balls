@@ -43,7 +43,7 @@ process.on('uncaughtException', (error) => {
 (async () => {
   await runEmojiSync();
 
-  global.paw = {
+  global.jingleballs = {
     bot: { color: '#F4C2C2' },
     addons: {
       ai: { geminiApiKeys: null }

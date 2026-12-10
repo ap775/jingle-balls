@@ -1,5 +1,5 @@
 // Developed by Cosmin
-// paw · music · disconnect
+// jingle balls · music · disconnect
 
 const { command } = require('../../../services/music/kit');
 const E = require('../../../services/music/emojis');
