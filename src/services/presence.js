@@ -6,7 +6,7 @@
 const { ActivityType } = require('discord.js');
 const config = require('../settings');
 
-const FALLBACK = '{prefix}help ♡ paw';
+const FALLBACK = '{prefix}help ♡ jingle balls';
 
 const fill = (template) => String(template || FALLBACK).replace(/\{prefix\}/g, config.PREFIX).slice(0, 128);
 

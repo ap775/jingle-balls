@@ -49,7 +49,7 @@ async function render({ theme, kind, user, guild, count }) {
     const ctx = canvas.getContext('2d');
 
     // 1. page: theme gradient, the avatar as a very soft wash, hairline frame
-    K.page(ctx, W, H, { top: U.mix(deep, tint, 0.14), bottom: deep, tagLeft: kind === 'b' ? 'paw / farewell' : 'paw / welcome', tagRight: 'paw', radius: 26 });
+    K.page(ctx, W, H, { top: U.mix(deep, tint, 0.14), bottom: deep, tagLeft: kind === 'b' ? 'jingle balls / farewell' : 'jingle balls / welcome', tagRight: 'jingle balls', radius: 26 });
     let avatar = null;
     try {
         avatar = await loadImage(user.displayAvatarURL({ extension: 'png', size: 256, forceStatic: true }));

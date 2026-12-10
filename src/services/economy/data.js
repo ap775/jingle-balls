@@ -79,7 +79,7 @@ const BREAK = { rod: 0.06, pickaxe: 0.05 };
  * The first four are the original assets, so shares people already own keep working.
  */
 const ASSETS = [
-    { id: 'paw',   name: 'Paw Corp',            sector: 'Conglomerate',   base: 100, vol: 0.09 },
+    { id: 'jingle',   name: 'Jingle Balls Corp',            sector: 'Conglomerate',   base: 100, vol: 0.09 },
     { id: 'moon',  name: 'Moon Mining',         sector: 'Resources',      base: 48,  vol: 0.18 },
     { id: 'leaf',  name: 'Leaf Foods',          sector: 'Agriculture',    base: 22,  vol: 0.08 },
     { id: 'gem',   name: 'Gem Labs',            sector: 'Biotech',        base: 260, vol: 0.16 },

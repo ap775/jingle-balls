@@ -153,7 +153,7 @@ function box(lines, innerWidth) {
 function printSystemReady(stats = {}) {
   const boot = ((Date.now() - BOOT) / 1000).toFixed(1);
   const mem = Math.round(process.memoryUsage().rss / 1048576);
-  const name = config.BOT_NAME || 'paw';
+  const name = config.BOT_NAME || 'jingle balls';
   const facts = [
     stats.tag ? paint(TEXT, stats.tag) : null,
     stats.guilds !== undefined ? `${paint(PINK, String(stats.guilds))} ${paint(MUTED, 'servers')}` : null,

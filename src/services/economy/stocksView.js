@@ -76,12 +76,12 @@ function detail(a, held, g, { at = Date.now() } = {}) {
 
 /** The little "find a stock" window behind the magnifier button. */
 function searchModal(customId) {
-    const input = new TextInputBuilder().setCustomId('code').setStyle(TextInputStyle.Short).setRequired(true).setMaxLength(40).setPlaceholder('paw, moon, cloud…');
+    const input = new TextInputBuilder().setCustomId('code').setStyle(TextInputStyle.Short).setRequired(true).setMaxLength(40).setPlaceholder('jingle, moon, cloud…');
     return new ModalBuilder().setCustomId(customId).setTitle('find a stock')
         .addLabelComponents(new LabelBuilder().setLabel('Stock code or name').setTextInputComponent(input));
 }
 
-/** code (paw) or part of a name (cloud) → the stock, or undefined. */
+/** code (jingle) or part of a name (cloud) → the stock, or undefined. */
 function find(query) {
     const q = String(query ?? '').toLowerCase().trim();
     if (!q) return undefined;

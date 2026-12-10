@@ -44,7 +44,7 @@ async function init() {
     // shares are locked for a while after buying; the lock belongs to the whole position in that stock
     await pool.query('ALTER TABLE eco_invest ADD COLUMN IF NOT EXISTS locked_until TIMESTAMPTZ');
 }
-const dbReady = init().then(() => pool.query("UPDATE eco_invest SET asset = 'paw' WHERE asset IN ('hope', 'evoke', 'reze', 'grace')").catch(() => {}));
+const dbReady = init().then(() => pool.query("UPDATE eco_invest SET asset = 'jingle' WHERE asset IN ('hope', 'evoke', 'reze', 'grace', 'paw')").catch(() => {}));
 
 // server settings
 

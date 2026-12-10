@@ -34,7 +34,7 @@ async function renderRank(o) {
 
     ctx.save();
     U.rr(ctx, 0, 0, W, H, 26); ctx.clip();
-    K.page(ctx, W, H, { top: T.top, bottom: T.bottom, art: avatar, light: !T.dark, tagLeft: 'paw / rank', tagRight: 'level up' });
+    K.page(ctx, W, H, { top: T.top, bottom: T.bottom, art: avatar, light: !T.dark, tagLeft: 'jingle balls / rank', tagRight: 'level up' });
     ctx.restore();
 
     // avatar: a plain circle

@@ -566,7 +566,7 @@ const lockLeft = (held) => (held?.lockedUntil && held.lockedUntil.getTime() > Da
 /** `stocks buy <code> <amount|all>` */
 async function buyShares(ctx, args) {
     const a = SV.find(args[0]);
-    if (!a) return bad(ctx, 'that stock doesn\'t exist.', 'See the codes with `stocks`. Example: `stocks buy paw 3`');
+    if (!a) return bad(ctx, 'that stock doesn\'t exist.', 'See the codes with `stocks`. Example: `stocks buy jingle 3`');
     const row = await me(ctx);
     const unit = D.ask(a);                                    // price of one share right now, at the ask
     const maxShares = Math.floor(row.wallet / unit);

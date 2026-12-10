@@ -10,7 +10,7 @@ const games = new Map();
 const IDLE = 5 * 60000;
 const NOMENTION = { allowedMentions: { parse: [], repliedUser: false } };
 const rid = (n) => crypto.randomInt(n);
-const mention = (id) => (id === 'bot' ? 'paw' : `<@${id}>`);
+const mention = (id) => (id === 'bot' ? 'jingle balls' : `<@${id}>`);
 const E = (description, kind = 'base') => ui.embed({ kind, description });
 const btn = (g, action, label, o = {}) => ui.btn(`gm:${g.id}:${action}`, label, o);
 
@@ -113,7 +113,7 @@ const c4 = {
         g.turn = 1 - g.turn;
         if (g.players[g.turn] === 'bot') {
             const bc = botCol4(g.board, g.turn), br = drop(g.board, bc, g.turn);
-            if (win4(g.board, br, bc)) return finish('**paw wins**', 'error');
+            if (win4(g.board, br, bc)) return finish('**jingle balls wins**', 'error');
             if (g.board[0].every((v) => v !== null)) return finish('**a draw**', 'warning');
             g.turn = 0;
         }

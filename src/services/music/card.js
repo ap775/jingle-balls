@@ -641,7 +641,7 @@ class MusicCard {
 
         /* ---- page: tinted fade, blurred cover underneath, brackets and two small tags ---- */
         ctx.save(); ctx.beginPath(); ctx.roundRect(0, 0, BW, BH, 22); ctx.clip();
-        K.page(ctx, BW, BH, { tint, art, tagLeft: 'paw / fm', tagRight: 'paw' });
+        K.page(ctx, BW, BH, { tint, art, tagLeft: 'jingle balls / fm', tagRight: 'jingle balls' });
         ctx.restore();
         const T = (str, x, y, o = {}) => U.text(ctx, str, x, y, o);
         const tag = (str, x, y, o = {}) => T(String(str).toUpperCase(), x, y, { font: U.FONT.regular, size: 9.5, color: dim(0.62), spacing: 1.4, ...o });

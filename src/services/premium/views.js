@@ -13,6 +13,7 @@ const V2 = MessageFlags.IsComponentsV2;
 const EPH = MessageFlags.Ephemeral;
 const COLOR = {};   // containers are clean, so there is no accent to pick
 
+const BOT_NAME = config.BOT_NAME || 'jingle balls';
 const BUY_URL = config.PREMIUM_URL || config.SUPPORT_SERVER;
 const ts = (d, s = 'F') => `<t:${Math.floor(new Date(d).getTime() / 1000)}:${s}>`;
 const box = () => ui.box('base');
@@ -67,7 +68,15 @@ const stateLine = (st, none = 'Not active') => (st?.active
     ? (st.permanent ? 'Active  ·  never expires' : `Active  ·  ends ${ts(st.expiresAt, 'R')}`)
     : st?.expired ? 'Ended' : none);
 
-const links = (label = 'Get premium') => ui.row(ui.link(label, BUY_URL), ui.link('Support server', config.SUPPORT_SERVER));
+/** Buttons for the premium cards. Premium is free — there is nothing to buy, so the only button is the support server, where the bot owner grants it. */
+const links = (label = 'Get premium free') => {
+    const btns = [];
+    if (BUY_URL && BUY_URL !== config.SUPPORT_SERVER) btns.push(ui.link(label, BUY_URL));
+    if (config.SUPPORT_SERVER) btns.push(ui.link('Support server', config.SUPPORT_SERVER));
+    return btns.length ? ui.row(...btns) : null;
+};
+/** Add the link row to a container when there is one to show. */
+const addLinks = (b, label) => { const r = links(label); if (r) b.addActionRowComponents(r); return b; };
 
 // building blocks
 
@@ -91,17 +100,18 @@ function overview(guild, status, { canTrial, isOwner, mine }) {
     const userState = mine?.user?.active ? short(mine.user) : mine?.viaServer ? 'active through your server ♡' : 'not active';
     const brandState = mine?.branding?.active ? short(mine.branding) : status?.active ? 'included with server premium' : 'not active';
     const lines = [
-        `### ${gem()}paw premium`,
+        `### ${gem()}${BOT_NAME} premium`,
+        '-# premium is free — the bot owner grants it, no payment',
         '-# pick only what you need ~',
         `> **server** · ${P.perks.embeds.premium} embeds & containers, extra welcome channels, own avatar, banner & bio${guild ? `\n> -# ${short(status)}` : ''}`,
         `> **user** · ${P.perks.children.premium} family children, ${P.perks.economy.premium}x economy, no captcha, more snapshots\n> -# ${userState}`,
         `> **branding** · only the bot avatar, banner & bio for one server${guild ? `\n> -# ${brandState}` : ''}`,
     ];
     if (guild && !status.active) {
-        lines.push(canTrial ? `-# try server premium free for ${P.TRIAL_DAYS} days with \`premium trial\` ✧`
-            : isOwner ? '-# this server already used its free trial~' : `-# the server owner can start a ${P.TRIAL_DAYS}-day free trial with \`premium trial\` ♡`);
+        lines.push(`-# ask the bot owner in the support server to grant it for this server ♡`);
     }
-    return box().addTextDisplayComponents(ui.text(lines.join('\n'))).addActionRowComponents(ui.row(ui.link('get premium', BUY_URL)));
+    const b = box().addTextDisplayComponents(ui.text(lines.join('\n')));
+    return addLinks(b);
 }
 
 /** `premium me`: just the person's own plans. */
@@ -118,14 +128,14 @@ function myPlans(user, mine) {
     b.addSeparatorComponents(ui.sep());
     b.addTextDisplayComponents(ui.text(
         on ? `**Active through**\n${via.map((v) => `- ${v}`).join('\n')}\n\n**You get**\n${PLANS.user.lines().map((l) => `- ${l}`).join('\n')}`
-            : `> You do not have User Premium yet.\n\n**It gives**\n${PLANS.user.lines().map((l) => `- ${l}`).join('\n')}`));
-    return b.addActionRowComponents(links());
+            : `> You do not have User Premium yet.\n-# Premium is free — ask the bot owner in the support server to grant it.\n\n**It gives**\n${PLANS.user.lines().map((l) => `- ${l}`).join('\n')}`));
+    return addLinks(b);
 }
 
 // trial
 
 function trialStarted(guild, status) {
-    return box()
+    const b = box()
         .addSectionComponents(head('Trial started', guild.name, pic(guild)))
         .addSeparatorComponents(ui.sep(true, true))
         .addTextDisplayComponents(ui.text(
@@ -134,13 +144,14 @@ function trialStarted(guild, status) {
         .addTextDisplayComponents(ui.text(`**What you unlocked**\n${PLANS.server.lines().map((l) => `- ${l}`).join('\n')}`))
         .addSeparatorComponents(ui.sep())
         .addTextDisplayComponents(ui.text('-# Try `serveravatar`, `serverbanner` and `serverbio`, or add a welcome channel with `welcome addchannel`.'))
-        .addActionRowComponents(links('Keep premium'));
+        .addTextDisplayComponents(ui.text('-# Premium is free — ask the bot owner in the support server to keep it after the trial.'));
+    return addLinks(b, 'Keep premium');
 }
 
 /** Sent to the server owner when the trial (or a grant) runs out. */
 function ended(guild, { source }) {
     const trial = source === 'trial';
-    return box()
+    const b = box()
         .addSectionComponents(head(trial ? 'Your trial has ended' : 'Your premium has ended', guild.name, pic(guild)))
         .addSeparatorComponents(ui.sep(true, true))
         .addTextDisplayComponents(ui.text(
@@ -155,12 +166,11 @@ function ended(guild, { source }) {
             `- Family size returns to ${P.perks.children.free} children`))
         .addSeparatorComponents(ui.sep())
         .addTextDisplayComponents(ui.text(
-            '**How to get premium**\n' +
-            '- Join the support server with the button below\n' +
-            '- Open a ticket and pick a plan\n' +
+            '**How to get premium back**\n' +
+            '- Premium is free — ask the bot owner in the support server to grant it again\n' +
             `- Send your server ID: \`${guild.id}\`\n` +
-            '-# It is switched on right away.'))
-        .addActionRowComponents(links('Get premium'));
+            '-# It is switched on right away.'));
+    return addLinks(b, 'Get premium free');
 }
 
 // upsell / errors
@@ -168,12 +178,12 @@ function ended(guild, { source }) {
 /** `need` says which plans unlock it. */
 function locked(feature, { canTrial = false, need = 'server' } = {}) {
     const plans = need === 'branding' ? 'Branding Premium or Server Premium' : 'Server Premium';
-    return box()
+    const b = box()
         .addTextDisplayComponents(ui.text(`-# ${gem()}PREMIUM\n### ${feature}\n> This needs **${plans}**.`))
         .addSeparatorComponents(ui.sep(false))
         .addTextDisplayComponents(ui.text(
-            `${canTrial ? `The server owner can try it free for ${P.TRIAL_DAYS} days with \`premium trial\`.\n` : ''}-# See every plan with \`premium\`.`))
-        .addActionRowComponents(links());
+            `-# Premium is free — ask the bot owner in the support server to grant it for this server.\n-# See every plan with \`premium\`.`));
+    return addLinks(b);
 }
 
 /**
@@ -186,15 +196,14 @@ function customizeLocked({ prefix = config.PREFIX, canTrial = false } = {}) {
     const star = gem() || '⭐ ';
     const body = [
         `${star}**bot customization** is a **premium-only** feature ♡`,
-        `**paw premium**: your own bot name, avatar, banner, bio and name style in this server, more saved embeds and containers, extra welcome channels and more. run \`${prefix}premium\` to buy.`,
+        `**${BOT_NAME} premium**: your own bot name, avatar, banner, bio and name style in this server, more saved embeds and containers, extra welcome channels and more. premium is free — ask the bot owner in the support server to grant it. run \`${prefix}premium\` to see the plans.`,
     ];
     const c = box().setAccentColor(LAVENDER);
     c.addTextDisplayComponents(ui.text(body[0]));
     c.addTextDisplayComponents(ui.text(body[1]));
     if (config.PREMIUM_PROMO) c.addTextDisplayComponents(ui.text(config.PREMIUM_PROMO));
-    if (canTrial) c.addTextDisplayComponents(ui.text(`-# the server owner can try it free for ${P.TRIAL_DAYS} days with \`${prefix}premium trial\` ♡`));
     c.addSeparatorComponents(ui.sep());
-    c.addActionRowComponents(ui.row(ui.link('get premium', BUY_URL, icon('premium') || '⭐')));
+    addLinks(c);
     if (config.VOTE_URL) c.addActionRowComponents(ui.row(ui.link('vote for higher limits', config.VOTE_URL)));
     if (config.PREMIUM_PAYMENTS) c.addTextDisplayComponents(ui.text(`-# ${config.PREMIUM_PAYMENTS}`));
     return c;
@@ -204,8 +213,8 @@ function trialDenied(reason, status) {
     switch (reason) {
         case 'not_owner': return notice('bad', 'Only the server owner can start the trial', '-# Ask the owner to run `premium trial`.');
         case 'active': return notice('info', 'Premium is already active', status.expiresAt ? `-# Ends ${ts(status.expiresAt, 'R')}` : '-# It never expires.');
-        case 'used': return notice('warn', 'This server already used its trial', '> Each server gets one free trial.').addActionRowComponents(links());
-        default: return notice('warn', 'You already used your trial', '> The free trial is once per server owner.').addActionRowComponents(links());
+        case 'used': return addLinks(notice('warn', 'This server already used its trial', '> Each server gets one free trial.\n-# Premium is free — ask the bot owner in the support server to grant it instead.'));
+        default: return addLinks(notice('warn', 'You already used your trial', '> The free trial is once per server owner.\n-# Premium is free — ask the bot owner in the support server to grant it instead.'));
     }
 }
 
@@ -320,8 +329,8 @@ async function nudge(ctx, { plan = 'server', topic, line }) {
         const c = box()
             .addTextDisplayComponents(ui.text(`### ${g}${NUDGE_TITLES[topic] ?? 'unlock more with premium'}`))
             .addTextDisplayComponents(ui.text(line))
-            .addTextDisplayComponents(ui.text(`${g}run \`${slash ? '/' : config.PREFIX}premium\`${BUY_URL ? ` or visit ${BUY_URL}` : ''}.\n-# thank you for helping paw grow ♡`));
-        if (BUY_URL) c.addActionRowComponents(ui.row(ui.link('get premium', BUY_URL)));
+            .addTextDisplayComponents(ui.text(`${g}run \`${slash ? '/' : config.PREFIX}premium\` — premium is free, ask the bot owner to grant it.\n-# thank you for helping ${BOT_NAME} grow ♡`));
+        if (config.SUPPORT_SERVER) c.addActionRowComponents(ui.row(ui.link('Support server', config.SUPPORT_SERVER)));
         if (slash) {
             if (!ctx.deferred && !ctx.replied) return;
             return await ctx.followUp({ components: [c], flags: V2 | EPH, allowedMentions: { parse: [] } });

@@ -131,7 +131,7 @@ async function renderShip(a, b, idA, idB) {
   const ctx = canvas.getContext('2d');
   roundRect(ctx, 0, 0, W, H, 30); ctx.clip();
 
-  K.page(ctx, W, H, { top: '#2a2326', bottom: '#151214', tagLeft: 'paw / ship', tagRight: 'paw' });
+  K.page(ctx, W, H, { top: '#2a2326', bottom: '#151214', tagLeft: 'jingle balls / ship', tagRight: 'jingle balls' });
 
   // two arched portraits, the second one stepped down
   const PW = 188, PH = 270;
