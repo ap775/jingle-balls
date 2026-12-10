@@ -26,7 +26,7 @@ if (missing.length) {
  *  required   BOT_TOKEN  CLIENT_ID  OWNER_ID  DATABASE_URL
  *  database   DATABASE_SSL (true/false, auto by default)  DB_POOL_MAX
  *  ai         GEMINI_API_KEY  GROQ_API_KEY  CEREBRAS_API_KEY  OPENROUTER_API_KEY  SARVAM_API_KEY
- *             CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID  POLLINATIONS_API_KEY  REMOVEBG_API_KEY
+ *             CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID  POLLINATIONS_API_KEY
  *  lastfm     LASTFM_API_KEY  LASTFM_API_SECRET (secret only for `lastfm login`)
  *  ip abuse   ABUSEIPDB_KEY (optional, free key from abuseipdb.com; adds report scores)
  *  feeds      SOCIAL_POLL_MINUTES (how often credit-based alerts check, default 15)
@@ -34,7 +34,7 @@ if (missing.length) {
  *             TWITCH_CLIENT_ID + TWITCH_CLIENT_SECRET   twitch (official, free)
  *             PINTEREST_COOKIE (optional)   *youtube search needs no key
  *  music      SPOTIFY_CLIENT_ID + SPOTIFY_CLIENT_SECRET  GENIUS_API_KEY
- *  other      SERPAPI_API_KEY (web search)  HELP_BANNER (image link)
+ *  other      SERPER_API_KEY (web search, 2,500 free on signup)  HELP_BANNER (image link)
  */
 
 module.exports = {
@@ -79,15 +79,14 @@ module.exports = {
 
     DATABASE_URL: env('DATABASE_URL'),
 
-    SERPAPI: {
-        API_KEY: env('SERPAPI_API_KEY') // web search
+    SERPER: {
+        API_KEY: env('SERPER_API_KEY') // web search (Google results as JSON)
     },
 
     // AI: each job uses its own provider. Everything is optional; set the keys you have (all have free tiers).
     //   chat + vision   NAVY_API_KEY (api.navy, set NAVY_MODEL) → GROQ_API_KEY (console.groq.com) → OPENROUTER_API_KEY → GEMINI_API_KEY → CEREBRAS_API_KEY
     //   speech          SARVAM_API_KEY (sarvam.ai, Indian languages + English)
     //   images          CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID (FLUX.1 / SDXL) → POLLINATIONS_API_KEY
-    //   background      REMOVEBG_API_KEY (remove.bg, 50 free a month)
     AI: {
         NAVY_KEY:       env('NAVY_API_KEY'),
         NAVY_URL:       env('NAVY_BASE_URL', 'https://api.navy/v1'),
@@ -98,7 +97,6 @@ module.exports = {
         CEREBRAS_KEY:   env('CEREBRAS_API_KEY'),
         SARVAM_KEY:     env('SARVAM_API_KEY'),
         POLLINATIONS_KEY: env('POLLINATIONS_API_KEY'),
-        REMOVEBG_KEY:   env('REMOVEBG_API_KEY'),
         GEMINI_MODEL:   env('GEMINI_MODEL', 'gemini-flash-latest'),
         GROQ_MODEL:     env('GROQ_MODEL', 'llama-3.3-70b-versatile'),
         GROQ_VISION:    env('GROQ_VISION_MODEL', 'meta-llama/llama-4-scout-17b-16e-instruct'),

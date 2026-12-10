@@ -830,7 +830,6 @@ const registry = {
       { name: 'rotate <degrees>',    description: 'Turn an image. Also flip, mirror and resize' },
       { name: 'circle',              description: 'Crop to a circle. Also round for rounded corners' },
       { name: 'glitch',              description: 'Glitch or deepfry an image' },
-      { name: 'removebg',            description: 'Cut out the background' },
     ]
   },
   autoreact: {

@@ -4,7 +4,6 @@
 // fast jobs       Groq → Cerebras → Gemini → OpenRouter    (automod / antinuke judging)
 // speech          Sarvam (bulbul)
 // images          Cloudflare FLUX.1 schnell / SDXL → Pollinations
-// background      remove.bg
 
 const config = require('../settings');
 
@@ -242,25 +241,7 @@ async function image(prompt, { model, shape = 'square', seed } = {}) {
   return { success: false, error: 'The image service is busy or refused that prompt. Try again.' };
 }
 
-// background removal
-
-const hasRemoveBg = () => !!A().REMOVEBG_KEY;
-
-async function removeBackground(buffer) {
-  if (!hasRemoveBg()) return { success: false, error: 'Background removal is not set up on this bot yet.' };
-  try {
-    const form = new FormData();
-    form.append('image_file', new Blob([buffer]), 'image.png');
-    form.append('size', 'auto');
-    const res = await post('https://api.remove.bg/v1.0/removebg', { method: 'POST', headers: { 'X-Api-Key': A().REMOVEBG_KEY }, body: form }, { timeout: 90000 });
-    if (!res.ok) return { success: false, error: res.status === 402 || res.status === 429 ? 'The monthly background removals are used up.' : 'Could not remove the background from that image.' };
-    return { success: true, buffer: Buffer.from(await res.arrayBuffer()) };
-  } catch (e) {
-    return { success: false, error: e.message };
-  }
-}
-
 module.exports = {
-  chat, hasChat, speech, hasSpeech, image, hasImages, removeBackground, hasRemoveBg,
+  chat, hasChat, speech, hasSpeech, image, hasImages,
   LANGS, LANG_NAMES, SPEAKERS, SHAPES, IMAGE_MODELS, detectLang,
 };

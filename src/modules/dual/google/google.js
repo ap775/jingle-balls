@@ -26,11 +26,11 @@ module.exports = {
             : args.join(' ');
         const userId = isSlash ? interactionOrMessage.user.id : interactionOrMessage.author.id;
 
-        if (!config.SERPAPI.API_KEY) {
+        if (!config.SERPER.API_KEY) {
             const container = new ContainerBuilder().setAccentColor(0x2B2D31)
                 .addTextDisplayComponents(new TextDisplayBuilder().setContent('### Google Search'))
                 .addSeparatorComponents(new SeparatorBuilder().setSpacing(SeparatorSpacingSize.Small).setDivider(true))
-                .addTextDisplayComponents(new TextDisplayBuilder().setContent('SerpApi key is not configured.'));
+                .addTextDisplayComponents(new TextDisplayBuilder().setContent('Serper key is not configured.'));
             return interactionOrMessage.reply({ components: [container], flags: MessageFlags.IsComponentsV2 });
         }
 
@@ -72,9 +72,15 @@ module.exports = {
         const paginationTarget = isSlash ? interactionOrMessage : loadingMsg;
 
         try {
-            const { getJson } = require('serpapi');
-            const searchResults = await getJson({ engine: 'google', q: query, api_key: config.SERPAPI.API_KEY });
-            const results = (searchResults.organic_results || []).slice(0, 25);
+            const res = await fetch('https://google.serper.dev/search', {
+                method: 'POST',
+                headers: { 'X-API-KEY': config.SERPER.API_KEY, 'Content-Type': 'application/json' },
+                body: JSON.stringify({ q: query }),
+                signal: AbortSignal.timeout(20000),
+            });
+            if (!res.ok) throw new Error(res.status === 401 || res.status === 403 ? 'API key' : res.status === 429 ? 'rate limit' : `Serper ${res.status}`);
+            const searchResults = await res.json();
+            const results = (searchResults.organic || []).slice(0, 25);
 
             if (results.length === 0) {
                 const container = new ContainerBuilder().setAccentColor(0x2B2D31)
@@ -120,7 +126,7 @@ module.exports = {
         } catch (error) {
             console.error('Google search error:', error);
             let msg = 'Failed to fetch results. Please try again later.';
-            if (error.message?.includes('API key')) msg = 'Invalid SerpAPI key.';
+            if (error.message?.includes('API key')) msg = 'Invalid Serper key.';
             else if (error.message?.includes('rate limit') || error.message?.includes('quota')) msg = 'Rate limit exceeded. Try again later.';
 
             const container = new ContainerBuilder().setAccentColor(0x2B2D31)

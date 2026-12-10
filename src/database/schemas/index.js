@@ -46,6 +46,7 @@ const FamilySettings = require('./FamilySettings');
 const PremiumGuild = require('./PremiumGuild');
 const PremiumPass = require('./PremiumPass');
 const GreetingChannel = require('./GreetingChannel');
+const PingOnJoinChannel = require('./PingOnJoinChannel');
 const Music247 = require('./Music247');
 const JailConfig = require('./JailConfig');
 const ConfessionConfig = require('./ConfessionConfig');
@@ -109,6 +110,7 @@ FamilySettings.init(sequelize);
 PremiumGuild.init(sequelize);
 PremiumPass.init(sequelize);
 GreetingChannel.init(sequelize);
+PingOnJoinChannel.init(sequelize);
 Music247.init(sequelize);
 JailConfig.init(sequelize);
 JailMember.init(sequelize);
@@ -173,6 +175,7 @@ const models = {
     PremiumGuild,
     PremiumPass,
     GreetingChannel,
+    PingOnJoinChannel,
     Music247,
     JailConfig,
     JailMember,

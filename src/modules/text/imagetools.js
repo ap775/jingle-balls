@@ -4,13 +4,11 @@
 // image grayscale             effect on the attached image, the image you replied to, a mentioned member's avatar, or yours
 // image blur 12               effects take an optional amount
 // image caption top|bottom    meme text
-// image removebg              cut out the background (needs a remove.bg key)
 
 const { MessageFlags, AttachmentBuilder, MediaGalleryBuilder, MediaGalleryItemBuilder } = require('discord.js');
 const { createCanvas, loadImage } = require('@napi-rs/canvas');
 const ui = require('../../services/ui');
 const { FX, fit, names } = require('../../services/imageFx');
-const provider = require('../../services/aiProvider');
 const emojis = require('../../services/emojiMap');
 
 const V2 = MessageFlags.IsComponentsV2;
@@ -53,8 +51,7 @@ async function download(url) {
 const list = () => ui.box('base')
   .addTextDisplayComponents(ui.text('### Image tools\nUse `image <effect> [amount]` on an attachment, a replied image, a mentioned member or yourself.'))
   .addSeparatorComponents(ui.sep(false))
-  .addTextDisplayComponents(ui.text(names().map(n => `\`${n}${FX[n].arg ? ` [${FX[n].arg}]` : ''}\`  ${FX[n].help}`).join('\n') +
-    `\n\`removebg\`  Cut out the background${provider.hasRemoveBg() ? '' : ' (not set up)'}`));
+  .addTextDisplayComponents(ui.text(names().map(n => `\`${n}${FX[n].arg ? ` [${FX[n].arg}]` : ''}\`  ${FX[n].help}`).join('\n')));
 
 module.exports = {
   name: 'image',
@@ -69,8 +66,7 @@ module.exports = {
     if (!effect || effect === 'list' || effect === 'help') return send(list());
 
     const fx = FX[effect];
-    if (!fx && effect !== 'removebg') return send(ui.warn(`There is no effect called \`${effect.slice(0, 20)}\`. Use \`image\` to see the list.`));
-    if (effect === 'removebg' && !provider.hasRemoveBg()) return send(ui.fail('Background removal is not set up on this bot yet.'));
+    if (!fx) return send(ui.warn(`There is no effect called \`${effect.slice(0, 20)}\`. Use \`image\` to see the list.`));
 
     const wait = await send(ui.box('base').addTextDisplayComponents(ui.text(`${emojis.loading} Working on it...`))).catch(() => null);
     const edit = (c, extra = {}) => (wait ? wait.edit({ content: null, components: [c].flat(), flags: V2, allowedMentions: { parse: [] }, ...extra }) : send(c, extra));
@@ -81,18 +77,12 @@ module.exports = {
       const raw = await download(url);
       let out, name = 'edited.png';
 
-      if (effect === 'removebg') {
-        const r = await provider.removeBackground(raw);
-        if (!r.success) return edit(ui.fail(r.error));
-        out = r.buffer;
-      } else {
-        const img = await loadImage(raw);
-        const arg = rest.join(' ').trim();
-        if (effect === 'caption' && !arg) return edit(ui.warn('Add the text: `image caption top text|bottom text`'));
-        const canvas = fx.run(fit(img), arg || undefined);
-        out = canvas.toBuffer('image/png');
-        if (out.length > 8 * 1024 * 1024) return edit(ui.fail('The result is too big to send. Try a smaller image.'));
-      }
+      const img = await loadImage(raw);
+      const arg = rest.join(' ').trim();
+      if (effect === 'caption' && !arg) return edit(ui.warn('Add the text: `image caption top text|bottom text`'));
+      const canvas = fx.run(fit(img), arg || undefined);
+      out = canvas.toBuffer('image/png');
+      if (out.length > 8 * 1024 * 1024) return edit(ui.fail('The result is too big to send. Try a smaller image.'));
 
       const box = ui.box('base')
         .addMediaGalleryComponents(new MediaGalleryBuilder().addItems(new MediaGalleryItemBuilder().setURL(`attachment://${name}`)))
