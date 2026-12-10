@@ -15,7 +15,7 @@ const INFO = {
 const data = new SlashCommandBuilder().setName('game').setDescription('Play a mini game with someone, even in DMs');
 for (const [name, [desc, needs]] of Object.entries(INFO)) {
     data.addSubcommand((c) => c.setName(name).setDescription(desc)
-        .addUserOption((o) => o.setName('opponent').setDescription(needs ? 'Who to play against' : 'Who to play against, leave empty to play jingle balls').setRequired(needs)));
+        .addUserOption((o) => o.setName('opponent').setDescription(needs ? 'Who to play against' : 'Who to play against, leave empty to play the bot').setRequired(needs)));
 }
 
 module.exports = {

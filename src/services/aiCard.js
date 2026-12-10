@@ -6,7 +6,7 @@ const { MessageFlags, ModalBuilder, TextInputBuilder, TextInputStyle, ActionRowB
 const ui = require('./ui');
 const emojis = require('../services/emojiMap');
 const provider = require('./aiProvider');
-const { SYSTEM_PROMPT, processAiResponse } = require('./aiUtils');
+const { SYSTEM_PROMPT, processAiResponse, fillName } = require('./aiUtils');
 const { saveMessage, getHistory } = require('../database/aiHistory');
 
 const PAGE = 3200;
@@ -92,7 +92,7 @@ async function runChat(ctx, prompt, { system = SYSTEM_PROMPT, convo = null, titl
     history = old.slice(-8).map(m => ({ role: m.role, content: m.content }));
   }
   history = history || [];
-  const messages = [{ role: 'system', content: system }, ...history.slice(-8), { role: 'user', content: prompt }];
+  const messages = [{ role: 'system', content: fillName(system) }, ...history.slice(-8), { role: 'user', content: prompt }];
 
   const r = await provider.chat(messages);
   if (!r.success) return fail(thinkMsg, ctx, r.error);

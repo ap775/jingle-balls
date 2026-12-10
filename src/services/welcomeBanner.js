@@ -7,6 +7,7 @@ const { createCanvas, loadImage } = require('@napi-rs/canvas');
 const { AttachmentBuilder } = require('discord.js');
 const U = require('./cardArt');
 const K = require('./cardKit');
+const config = require('../settings');
 
 const W = 1400, H = 240;
 
@@ -49,7 +50,7 @@ async function render({ theme, kind, user, guild, count }) {
     const ctx = canvas.getContext('2d');
 
     // 1. page: theme gradient, the avatar as a very soft wash, hairline frame
-    K.page(ctx, W, H, { top: U.mix(deep, tint, 0.14), bottom: deep, tagLeft: kind === 'b' ? 'jingle balls / farewell' : 'jingle balls / welcome', tagRight: 'jingle balls', radius: 26 });
+    K.page(ctx, W, H, { top: U.mix(deep, tint, 0.14), bottom: deep, tagLeft: kind === 'b' ? `${config.BOT_NAME || 'jingle balls'} / farewell` : `${config.BOT_NAME || 'jingle balls'} / welcome`, tagRight: config.BOT_NAME || 'jingle balls', radius: 26 });
     let avatar = null;
     try {
         avatar = await loadImage(user.displayAvatarURL({ extension: 'png', size: 256, forceStatic: true }));

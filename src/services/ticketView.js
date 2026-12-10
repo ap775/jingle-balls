@@ -127,7 +127,7 @@ function tabRows(tab, panel, guild) {
     case 'appearance':
       return [
         editRow(P, 'Style', `${s.look === 'card' ? 'Container' : 'Embed'}${s.look === 'card' ? (s.containerName ? ` · saved \`${s.containerName}\`` : '') : (s.embedName ? ` · saved \`${s.embedName}\`` : '')}`, 'look'),
-        editRow(P, 'Text and footer', `${preview(s.title, 40)} · #${String(s.color).replace('#', '').toUpperCase()}${raw.author ? ' · author' : ''}\nFooter: ${s.footer || 'fixed to jingle balls (custom text is premium)'}`, 'paneltext'),
+        editRow(P, 'Text and footer', `${preview(s.title, 40)} · #${String(s.color).replace('#', '').toUpperCase()}${raw.author ? ' · author' : ''}\nFooter: ${s.footer || `fixed to ${config.BOT_NAME || 'jingle balls'} (custom text is premium)`}`, 'paneltext'),
         editRow(P, 'Images', [raw.banner || s.image ? 'banner' : null, raw.thumb || s.thumbnail ? 'thumbnail' : null].filter(Boolean).join(' · ') || null, 'images', 'Upload'),
         editRow(P, 'Button', raw.buttonLabel ? `${raw.buttonLabel} · ${STYLE_NAME[s.buttonStyle]} · ${LAYOUT_NAME[s.layout]}` : null, 'button'),
         editRow(P, 'Dropdown placeholder', raw.placeholder, 'placeholder'),
@@ -226,7 +226,7 @@ function openRows(panel, s) {
 
 const siteOf = () => String(config.WEBSITE || config.SUPPORT_SERVER || '').replace(/^https?:\/\//, '').replace(/\/+$/, '');
 /** Free servers always carry this footer. */
-const brandFooter = () => `Powered by jingle balls${siteOf() ? ` · ${siteOf()}` : ''}`;
+const brandFooter = () => `Powered by ${config.BOT_NAME || 'jingle balls'}${siteOf() ? ` · ${siteOf()}` : ''}`;
 
 /**
  * The message posted in the panel channel (and shown by Preview).
@@ -463,7 +463,7 @@ const MODALS = {
         label('Description', null, textInput('desc', { value: s.description, paragraph: true, max: 1800 })),
         label('Colour', 'Hex, like 5865F2', textInput('color', { value: s.color, max: 7, required: false })),
         label('Author line', 'Optional small text above the title', textInput('author', { value: s.author, required: false, max: 100 })),
-        ...(paid ? [label('Footer', 'Premium. Leave empty for the jingle balls footer', textInput('footer', { value: s.footer, required: false, max: 100 }))] : []),
+        ...(paid ? [label('Footer', `Premium. Leave empty for the ${config.BOT_NAME || 'jingle balls'} footer`, textInput('footer', { value: s.footer, required: false, max: 100 }))] : []),
       ];
     },
     apply: async (i, panel, guild) => {

@@ -6,9 +6,9 @@
 const { ActivityType } = require('discord.js');
 const config = require('../settings');
 
-const FALLBACK = '{prefix}help ♡ jingle balls';
+const FALLBACK = () => `{prefix}help ♡ ${config.BOT_NAME || 'jingle balls'}`;
 
-const fill = (template) => String(template || FALLBACK).replace(/\{prefix\}/g, config.PREFIX).slice(0, 128);
+const fill = (template) => String(template || FALLBACK()).replace(/\{prefix\}/g, config.PREFIX).slice(0, 128);
 
 function startPresence(client) {
   const cfg = config.STATUS || {};

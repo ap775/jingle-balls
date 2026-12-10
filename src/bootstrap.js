@@ -266,6 +266,18 @@ process.on('uncaughtException', (error) => {
   client.once('clientReady', async () => {
     printSuccess(`Authentication successful → ${colors.PURPLE}${client.user.tag}${colors.RESET}`);
 
+    // The name on the Discord Developer Portal is the source of truth: sync the
+    // single BOT_NAME variable from the live username, so every message, card,
+    // premium container and AI prompt uses it without a code change. The env var
+    // is only the fallback for before login. If the activity text was just the
+    // old bot name, it follows the rename too; a custom activity is left alone.
+    if (client.user?.username) {
+      const oldName = config.BOT_NAME;
+      config.BOT_NAME = client.user.username;
+      if (oldName && config.STATUS?.text === oldName) config.STATUS.text = client.user.username;
+      if (oldName && oldName !== client.user.username) printInfo(`Bot name synced from Discord: ${client.user.username}`);
+    }
+
     botLogger.init(client);
 
     startPresence(client);

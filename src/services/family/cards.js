@@ -7,6 +7,7 @@
 const { createCanvas, loadImage } = require('@napi-rs/canvas');
 const U = require('../cardArt');
 const K = require('../cardKit');
+const config = require('../../settings');
 const R = require('./relations');
 
 const { FONT } = U;
@@ -51,7 +52,7 @@ function rule(ctx, x1, x2, y, { color = C.line, orn = null, ornColor = C.gold } 
 
 /** Page: soft charcoal gradient, a hairline frame with small corner ticks. */
 function backdrop(ctx, w, h, { glowA = C.rose } = {}) {
-    K.page(ctx, w, h, { top: '#2b2027', bottom: '#0d090c', tagLeft: 'jingle balls / family', tagRight: 'jingle balls', radius: 36 });
+    K.page(ctx, w, h, { top: '#2b2027', bottom: '#0d090c', tagLeft: `${config.BOT_NAME || 'jingle balls'} / family`, tagRight: config.BOT_NAME || 'jingle balls', radius: 36 });
 }
 
 /** Round avatar with one hairline ring set off from it. Falls back to an initial on a quiet disc. */

@@ -5,6 +5,7 @@
 const { createCanvas, loadImage } = require('@napi-rs/canvas');
 const U = require('./cardArt');
 const K = require('./cardKit');
+const config = require('../settings');
 
 const W = 900, H = 690;
 
@@ -104,7 +105,7 @@ async function renderProfile(o) {
     const socials = (o.socials ?? []).slice(0, 3).map((s) => s.platform);
     ctx.save();
     U.rr(ctx, 0, 0, W, H - cut, 30); ctx.clip();
-    K.page(ctx, W, H - cut, { top: T.top, bottom: T.bottom, art: banner ? null : avatar, light: !T.dark, tagLeft: 'jingle balls / profile', tagRight: socials.length ? socials.join(' / ') : 'jingle balls' });
+    K.page(ctx, W, H - cut, { top: T.top, bottom: T.bottom, art: banner ? null : avatar, light: !T.dark, tagLeft: `${config.BOT_NAME || 'jingle balls'} / profile`, tagRight: socials.length ? socials.join(' / ') : (config.BOT_NAME || 'jingle balls') });
     const BH = 270;
     if (banner) {
         ctx.save(); ctx.beginPath(); ctx.rect(0, 0, W, BH); ctx.clip();

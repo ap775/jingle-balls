@@ -6,6 +6,7 @@ const { createCanvas, loadImage } = require('@napi-rs/canvas');
 const U = require('./cardArt');
 const K = require('./cardKit');
 const { resolveTheme } = require('./profileCard2');
+const config = require('../settings');
 
 const W = 900, H = 300;
 
@@ -34,7 +35,7 @@ async function renderRank(o) {
 
     ctx.save();
     U.rr(ctx, 0, 0, W, H, 26); ctx.clip();
-    K.page(ctx, W, H, { top: T.top, bottom: T.bottom, art: avatar, light: !T.dark, tagLeft: 'jingle balls / rank', tagRight: 'level up' });
+    K.page(ctx, W, H, { top: T.top, bottom: T.bottom, art: avatar, light: !T.dark, tagLeft: `${config.BOT_NAME || 'jingle balls'} / rank`, tagRight: 'level up' });
     ctx.restore();
 
     // avatar: a plain circle

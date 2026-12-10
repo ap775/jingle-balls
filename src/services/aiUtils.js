@@ -7,6 +7,9 @@ const { saveMessage, getHistory } = require('../database/aiHistory');
 const SYSTEM_PROMPT = config.AI_PROMPTS.SYSTEM_PROMPT;
 const CASUAL_PROMPT = config.AI_PROMPTS.CASUAL_PROMPT;
 
+/** Fill the {BOT_NAME} placeholder in a prompt with the live bot name (synced from Discord at startup). */
+const fillName = (s) => String(s ?? '').replaceAll('{BOT_NAME}', config.BOT_NAME || 'jingle balls');
+
 const provider = require('./aiProvider');
 
 // Kept for older callers (guardAI, channel auto-reply): same shape as before, now served by the free provider.
@@ -23,7 +26,7 @@ const makeApiRequest = async (messages, options = {}) => {
 
 const buildMessagesWithHistory = async (userId, channelId, guildId, userMessage, systemPrompt, includeHistory = true) => {
     const messages = [
-        { role: 'system', content: systemPrompt }
+        { role: 'system', content: fillName(systemPrompt) }
     ];
     
     if (includeHistory) {
@@ -166,6 +169,7 @@ const hasApiKey = () => provider.hasChat();
 module.exports = {
     SYSTEM_PROMPT,
     CASUAL_PROMPT,
+    fillName,
     generateAiResponse,
     splitMessage,
     processAiResponse,

@@ -13,7 +13,6 @@ const V2 = MessageFlags.IsComponentsV2;
 const EPH = MessageFlags.Ephemeral;
 const COLOR = {};   // containers are clean, so there is no accent to pick
 
-const BOT_NAME = config.BOT_NAME || 'jingle balls';
 const BUY_URL = config.PREMIUM_URL || config.SUPPORT_SERVER;
 const ts = (d, s = 'F') => `<t:${Math.floor(new Date(d).getTime() / 1000)}:${s}>`;
 const box = () => ui.box('base');
@@ -100,7 +99,7 @@ function overview(guild, status, { canTrial, isOwner, mine }) {
     const userState = mine?.user?.active ? short(mine.user) : mine?.viaServer ? 'active through your server ♡' : 'not active';
     const brandState = mine?.branding?.active ? short(mine.branding) : status?.active ? 'included with server premium' : 'not active';
     const lines = [
-        `### ${gem()}${BOT_NAME} premium`,
+        `### ${gem()}${config.BOT_NAME || 'jingle balls'} premium`,
         '-# premium is free — the bot owner grants it, no payment',
         '-# pick only what you need ~',
         `> **server** · ${P.perks.embeds.premium} embeds & containers, extra welcome channels, own avatar, banner & bio${guild ? `\n> -# ${short(status)}` : ''}`,
@@ -196,7 +195,7 @@ function customizeLocked({ prefix = config.PREFIX, canTrial = false } = {}) {
     const star = gem() || '⭐ ';
     const body = [
         `${star}**bot customization** is a **premium-only** feature ♡`,
-        `**${BOT_NAME} premium**: your own bot name, avatar, banner, bio and name style in this server, more saved embeds and containers, extra welcome channels and more. premium is free — ask the bot owner in the support server to grant it. run \`${prefix}premium\` to see the plans.`,
+        `**${config.BOT_NAME || 'jingle balls'} premium**: your own bot name, avatar, banner, bio and name style in this server, more saved embeds and containers, extra welcome channels and more. premium is free — ask the bot owner in the support server to grant it. run \`${prefix}premium\` to see the plans.`,
     ];
     const c = box().setAccentColor(LAVENDER);
     c.addTextDisplayComponents(ui.text(body[0]));
@@ -329,7 +328,7 @@ async function nudge(ctx, { plan = 'server', topic, line }) {
         const c = box()
             .addTextDisplayComponents(ui.text(`### ${g}${NUDGE_TITLES[topic] ?? 'unlock more with premium'}`))
             .addTextDisplayComponents(ui.text(line))
-            .addTextDisplayComponents(ui.text(`${g}run \`${slash ? '/' : config.PREFIX}premium\` — premium is free, ask the bot owner to grant it.\n-# thank you for helping ${BOT_NAME} grow ♡`));
+            .addTextDisplayComponents(ui.text(`${g}run \`${slash ? '/' : config.PREFIX}premium\` — premium is free, ask the bot owner to grant it.\n-# thank you for helping ${config.BOT_NAME || 'jingle balls'} grow ♡`));
         if (config.SUPPORT_SERVER) c.addActionRowComponents(ui.row(ui.link('Support server', config.SUPPORT_SERVER)));
         if (slash) {
             if (!ctx.deferred && !ctx.replied) return;
