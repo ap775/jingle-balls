@@ -5,7 +5,7 @@
 
 const crypto = require('crypto');
 const ui = require('../ui');
-const config = require('../settings');
+const config = require('../../settings');
 const botName = () => config.BOT_NAME || 'jingle balls';
 
 const games = new Map();
